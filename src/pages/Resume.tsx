@@ -89,17 +89,18 @@ const Resume = () => {
             </span>
           </>
         }
-        description="19 years old. First-year B.Tech at NITK Suratkal. AI Technologist. Founder of AI WALLAH. This page is a quick look at the work, the skills, and the track record."
+        description="19 years old. B.Tech at NITK Suratkal. AI Technologist. Founder of AI WALLAH. This page is a quick look at the work, the skills, and the track record."
         metrics={[
           { label: "Role", value: "Founder, AI Technologist" },
           { label: "Based in", value: "NITK Suratkal, Karnataka, India" },
-          { label: "Studying", value: "B.Tech, NITK Suratkal (1st year)" },
+          { label: "Studying", value: "B.Tech, NITK Suratkal" },
+          { label: "Email", value: "akshatg@aiwallah.in" },
         ]}
         aside={
           <div className="space-y-5">
             <p className="text-[0.68rem] font-semibold uppercase tracking-[0.24em] text-primary">In short</p>
             <h2 className="text-[clamp(1.5rem,4vw,2.5rem)] font-semibold tracking-tight leading-[1.2] text-foreground">
-              I build AI systems for real businesses, while still in my first year of college.
+              I build AI systems for real businesses.
             </h2>
             <p className="text-sm leading-7 text-muted-foreground sm:text-base">
               Founder of AI WALLAH. AI Technologist. The work below is what I have actually shipped so far.
@@ -139,8 +140,7 @@ const Resume = () => {
               <h3 className="text-lg font-semibold tracking-tight text-foreground">
                 National Institute of Technology Karnataka (NITK), Suratkal
               </h3>
-              <p className="text-sm text-muted-foreground">B.Tech, First Year</p>
-              <p className="text-[0.7rem] uppercase tracking-[0.2em] text-muted-foreground">Sep 2025 – 2029</p>
+              <p className="text-sm text-muted-foreground">B.Tech, NITK Suratkal</p>
             </div>
 
             <div className="mt-10 border-t border-white/8 pt-6">

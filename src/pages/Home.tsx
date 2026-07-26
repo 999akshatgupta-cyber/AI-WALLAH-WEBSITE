@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 
 import Hero from "@/components/Hero";
 import SiteLayout from "@/components/SiteLayout";
+import StatsSection from "@/components/StatsSection";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -34,6 +35,14 @@ const capabilities = [
 ];
 
 const selectedProjects = [
+  {
+    title: "Custom AI Systems",
+    description:
+      "Bespoke AI integrations for coaching platforms, professional services, and enterprise teams. If your workflow is unique, your system should be too.",
+    tags: ["Custom Build", "Enterprise", "Industry-Specific"],
+    bgClass: "bg-gradient-to-br from-[#00b09b] to-[#001f18] ring-1 ring-inset ring-[#96c93d]/30",
+    image: "/Custom AI Systems.jpeg",
+  },
   {
     title: "AI Voice Agents",
     description:
@@ -73,14 +82,6 @@ const selectedProjects = [
     tags: ["YouTube", "Instagram", "Content Pipeline"],
     bgClass: "bg-gradient-to-br from-[#E65C00] to-[#331100] ring-1 ring-inset ring-[#FF9900]/30",
     image: "/Content Automation.jpeg",
-  },
-  {
-    title: "Custom AI Systems",
-    description:
-      "Bespoke AI integrations for coaching platforms, professional services, and enterprise teams. If your workflow is unique, your system should be too.",
-    tags: ["Custom Build", "Enterprise", "Industry-Specific"],
-    bgClass: "bg-gradient-to-br from-[#00b09b] to-[#001f18] ring-1 ring-inset ring-[#96c93d]/30",
-    image: "/Custom AI Systems.jpeg",
   },
 ];
 
@@ -200,6 +201,8 @@ const Home = () => {
           })}
         </div>
       </section>
+
+      <StatsSection />
 
       {/* ── OUR SERVICES / FEATURED CASES ─────────────────────────── */}
       <section className="container py-24 sm:py-32 font-sans">

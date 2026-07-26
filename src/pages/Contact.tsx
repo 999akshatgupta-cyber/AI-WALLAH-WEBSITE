@@ -8,7 +8,8 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 
-const FORM_ENDPOINT = "https://formsubmit.co/ajax/999akshatgupta@gmail.com";
+const FORM_ENDPOINT = "https://formsubmit.co/ajax/akshatg@aiwallah.in";
+const CONTACT_EMAIL = "akshatg@aiwallah.in";
 
 const auditSteps = [
   {
@@ -64,14 +65,14 @@ const Contact = () => {
         throw new Error("Form submission failed");
       }
 
-      toast.success("Message sent. Akshat will get back to you within a day or two.");
+      toast.success("Message sent. We'll get back to you within a day or two.");
       setName("");
       setCompany("");
       setEmail("");
       setPhone("");
       setMessage("");
     } catch {
-      toast.error("Something went wrong. Please email 999akshatgupta@gmail.com directly.");
+      toast.error(`Something went wrong. Please email ${CONTACT_EMAIL} directly.`);
     } finally {
       setIsSubmitting(false);
     }
@@ -91,7 +92,7 @@ const Contact = () => {
         }
         description="Send a short note about your business and where the friction is. We'll get back to you and figure out, together, whether AI is the right fit for what you're trying to fix."
         metrics={[
-          { label: "Email", value: "999akshatgupta@gmail.com" },
+          { label: "Email", value: CONTACT_EMAIL },
           { label: "Phone", value: "+91 77375 72066" },
           { label: "Based in", value: "NITK Suratkal, Karnataka, India" },
         ]}
@@ -186,7 +187,11 @@ const Contact = () => {
               </Button>
 
               <p className="text-xs leading-6 text-muted-foreground">
-                Or just email <a className="text-foreground underline-offset-4 hover:underline" href="mailto:999akshatgupta@gmail.com">999akshatgupta@gmail.com</a> directly.
+                Or just email{" "}
+                <a className="text-foreground underline-offset-4 hover:underline" href={`mailto:${CONTACT_EMAIL}`}>
+                  {CONTACT_EMAIL}
+                </a>{" "}
+                directly.
               </p>
             </form>
           </article>
@@ -197,11 +202,11 @@ const Contact = () => {
               <ul className="mt-6 space-y-4 text-sm">
                 <li>
                   <a
-                    href="mailto:999akshatgupta@gmail.com"
+                    href={`mailto:${CONTACT_EMAIL}`}
                     className="group inline-flex items-center gap-3 text-foreground transition-colors hover:text-primary"
                   >
                     <Mail className="h-4 w-4 text-primary" />
-                    <span>999akshatgupta@gmail.com</span>
+                    <span>{CONTACT_EMAIL}</span>
                   </a>
                 </li>
                 <li>

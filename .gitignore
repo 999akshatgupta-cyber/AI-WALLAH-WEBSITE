@@ -24,6 +24,10 @@ dist-ssr
 *.sln
 *.sw?
 
+# Local-only backups and audit artifacts
+_archive/
+.baseline/
+
 # Temp/scratch files
 tmp-*.png
 tmp-video-frames/

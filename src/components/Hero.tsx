@@ -20,17 +20,30 @@ const heroPanels = [
   {
     icon: Workflow,
     title: "Intelligent Automation",
-    description: "We connect your existing tools and automate manual handoffs that slow your team down.",
+    description: "We connect your existing tools and automate the manual handoffs that slow your team down.",
+    exampleLabel: "Built for a CA firm",
+    example:
+      "Client documents, recurring filings and internal reporting now move through the workflow on their own — no one re-enters the same data twice.",
+    image: "/builds/automation.png",
   },
   {
     icon: AudioWaveform,
     title: "Data & Insights",
-    description: "We turn raw, messy business data into clear, actionable intelligence using custom AI models.",
+    description: "We turn raw, messy business data into decisions your team can act on the same day.",
+    exampleLabel: "Built for a coaching institute",
+    example:
+      "Every student's mock test is broken down by topic, concept and difficulty automatically — so teachers know exactly what to fix, not just the score.",
+    image: "/builds/data-insights.png",
+    imagePosition: "object-top",
   },
   {
     icon: Bot,
     title: "Customer Interaction",
-    description: "Voice and text agents that handle frontline inquiries instantly, 24/7, with a human touch.",
+    description: "Voice and text agents that handle frontline questions instantly, 24/7, in your brand's tone.",
+    exampleLabel: "Built for a customer support team",
+    example:
+      "An agent trained on the business's own documents, FAQs and past chats answers repeat queries — the team only steps in when it actually matters.",
+    image: "/builds/customer-interaction.png",
   },
 ];
 
@@ -275,7 +288,7 @@ const Hero = () => {
               className={`text-[clamp(3.5rem,10vw,7.5rem)] font-medium leading-[1.1] tracking-tight text-white transition-all duration-1000 ease-out ${isIntroActive ? "translate-y-0 scale-100 opacity-100" : "translate-y-8 scale-95 opacity-0"
                 }`}
             >
-              hello.
+              Hello
             </h1>
             <p
               className={`mt-4 text-[clamp(1.2rem,3vw,2.5rem)] font-normal tracking-tight text-white/90 transition-all delay-200 duration-1000 ease-out ${isIntroActive ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0"
@@ -306,16 +319,19 @@ const Hero = () => {
             </span>
           </div>
 
-          {/* Main Headline */}
-          <h1 className="mt-8 max-w-[1000px] text-[clamp(2.5rem,8vw,6.5rem)] font-bold leading-[1.05] tracking-tight text-white animate-in fade-in slide-in-from-bottom-10 duration-700 ease-out drop-shadow-lg" style={{ animationDelay: '250ms' }}>
-            We build AI systems
-            <br className="hidden sm:block" />{" "}
-            that do your <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-primary/80 to-primary/50">repetitive</span> work.
+          {/* Main Headline — website tagline */}
+          <h1 className="mt-8 max-w-[18ch] sm:max-w-[22ch] text-[clamp(2.5rem,8vw,6rem)] font-bold leading-[1.08] tracking-tight text-white animate-in fade-in slide-in-from-bottom-10 duration-700 ease-out drop-shadow-lg text-balance" style={{ animationDelay: '250ms' }}>
+            Automate up to{" "}
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-primary/80 to-primary/50">80%</span>
+            <br />
+            of your repetitive work
+            <br />
+            with AI.
           </h1>
 
           {/* Subheadline */}
-          <p className="mt-8 max-w-[700px] text-[clamp(1.1rem,2.5vw,1.3rem)] leading-relaxed text-zinc-400 animate-in fade-in slide-in-from-bottom-8 duration-700 ease-out" style={{ animationDelay: '400ms' }}>
-            Stop paying humans to do data entry, answer repetitive emails, and click buttons. We build custom AI software that runs your operations automatically, so your team can focus on growth.
+          <p className="mt-8 max-w-[48rem] text-[clamp(1.1rem,2.5vw,1.3rem)] leading-relaxed text-zinc-400 animate-in fade-in slide-in-from-bottom-8 duration-700 ease-out text-pretty" style={{ animationDelay: '400ms' }}>
+            Stop paying humans to do robot work like data entry, repetitive emails, and clicking buttons. We build custom AI systems that run these operations automatically, so your team can focus on growth.
           </p>
 
           {/* CTA Buttons */}
@@ -416,16 +432,35 @@ const Hero = () => {
             {heroPanels.map((panel) => (
               <div
                 key={panel.title}
-                className="group rounded-[1.6rem] border border-white/8 bg-white/[0.03] p-6 transition-all duration-300 hover:bg-white/[0.08] hover:border-white/20 hover:-translate-y-1"
+                className="group flex flex-col overflow-hidden rounded-[1.6rem] border border-white/8 bg-white/[0.03] transition-all duration-300 hover:bg-white/[0.08] hover:border-white/20 hover:-translate-y-1"
               >
-                <div className="flex flex-col gap-4">
-                  <div className="grid h-12 w-12 shrink-0 place-items-center rounded-[1rem] border border-primary/20 bg-primary/10 text-primary transition-transform duration-300 group-hover:scale-110">
-                    <panel.icon className="h-5 w-5" />
+                <div className="relative aspect-[16/9] overflow-hidden bg-black">
+                  <img
+                    src={panel.image}
+                    alt={panel.title}
+                    loading="lazy"
+                    className={`h-full w-full object-cover transition-transform duration-700 group-hover:scale-105 ${panel.imagePosition ?? "object-center"}`}
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
+                </div>
+
+                <div className="flex flex-1 flex-col p-6">
+                  <div className="flex flex-col gap-4">
+                    <div className="grid h-12 w-12 shrink-0 place-items-center rounded-[1rem] border border-primary/20 bg-primary/10 text-primary transition-transform duration-300 group-hover:scale-110">
+                      <panel.icon className="h-5 w-5" />
+                    </div>
+
+                    <div className="space-y-2">
+                      <h3 className="text-xl font-semibold tracking-[-0.03em] text-white">{panel.title}</h3>
+                      <p className="text-sm leading-7 text-zinc-400">{panel.description}</p>
+                    </div>
                   </div>
 
-                  <div className="space-y-2">
-                    <h3 className="text-xl font-semibold tracking-[-0.03em] text-white">{panel.title}</h3>
-                    <p className="text-sm leading-7 text-zinc-400">{panel.description}</p>
+                  <div className="mt-6 flex-grow rounded-[1.1rem] border border-white/8 bg-black/40 p-5">
+                    <p className="text-[0.62rem] font-semibold uppercase tracking-[0.18em] text-primary">
+                      {panel.exampleLabel}
+                    </p>
+                    <p className="mt-3 text-sm leading-7 text-zinc-300">{panel.example}</p>
                   </div>
                 </div>
               </div>
