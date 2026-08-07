@@ -22,10 +22,16 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: Claude-Web
+Allow: /
+
 User-agent: PerplexityBot
 Allow: /
 
 User-agent: *
 Allow: /
+
+# Content usage preferences for AI systems (contentsignals.org)
+Content-Signal: ai-train=no, search=yes, ai-input=yes
 
 Sitemap: https://aiwallah.in/sitemap.xml

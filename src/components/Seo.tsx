@@ -25,11 +25,14 @@ const Seo = ({
     : null;
 
   return (
-    <Helmet>
+    <Helmet prioritizeSeoTags defer={false}>
+      <html lang="en" />
       <title>{title}</title>
       <meta name="description" content={description} />
       <link rel="canonical" href={url} />
       {noindex ? <meta name="robots" content="noindex,nofollow" /> : <meta name="robots" content="index,follow" />}
+      <meta httpEquiv="Content-Signal" content="ai-train=no, search=yes, ai-input=yes" />
+      <meta name="content-signal" content="ai-train=no, search=yes, ai-input=yes" />
 
       <meta property="og:type" content={ogType} />
       <meta property="og:site_name" content={SITE_NAME} />
