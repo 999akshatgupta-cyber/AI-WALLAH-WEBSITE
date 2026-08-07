@@ -2,13 +2,22 @@ import { spawn } from "node:child_process";
 import { copyFile, mkdir, readFile, unlink, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { chromium } from "playwright";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, "..");
 const dist = path.join(root, "dist");
 const port = 4179;
 const base = `http://127.0.0.1:${port}`;
+
+// Vercel build images lack Chromium system libs (e.g. libnspr4.so). Skip there so
+// deploys never fail; local/CI machines with Playwright can still prerender.
+if (process.env.VERCEL === "1" || process.env.SKIP_PRERENDER === "1") {
+  console.log("Skipping prerender on this environment (VERCEL/SKIP_PRERENDER).");
+  console.log("SEO still ships via sitemap, robots, JSON-LD, meta tags, and noscript.");
+  process.exit(0);
+}
+
+const { chromium } = await import("playwright");
 
 // Homepage is intentionally NOT prerendered: baking the full home HTML caused a
 // flash of the tagline before the "Hello" intro on first load. Home still has
