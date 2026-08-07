@@ -8,6 +8,10 @@ import About from "./pages/About";
 import Projects from "./pages/Projects";
 import Resume from "./pages/Resume";
 import Contact from "./pages/Contact";
+import Solutions from "./pages/Solutions";
+import AiForCaFirms from "./pages/solutions/AiForCaFirms";
+import AiForCoaching from "./pages/solutions/AiForCoaching";
+import AiForSupport from "./pages/solutions/AiForSupport";
 import NotFound from "./pages/NotFound";
 import ScrollToTop from "./components/ScrollToTop";
 import ErrorBoundary from "./components/ErrorBoundary";
@@ -28,6 +32,10 @@ const App = () => (
             <Route path="/projects" element={<Projects />} />
             <Route path="/resume" element={<Resume />} />
             <Route path="/contact" element={<Contact />} />
+            <Route path="/solutions" element={<Solutions />} />
+            <Route path="/ai-for-ca-firms" element={<AiForCaFirms />} />
+            <Route path="/ai-for-coaching-institutes" element={<AiForCoaching />} />
+            <Route path="/ai-for-customer-support" element={<AiForSupport />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
           </Routes>

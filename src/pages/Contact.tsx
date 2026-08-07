@@ -3,10 +3,12 @@ import { Github, Linkedin, Mail, MapPin, Phone } from "lucide-react";
 import { toast } from "sonner";
 
 import PageHero from "@/components/PageHero";
+import Seo from "@/components/Seo";
 import SiteLayout from "@/components/SiteLayout";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
+import { pageSeo } from "@/lib/seo";
 
 const FORM_ENDPOINT = "https://formsubmit.co/ajax/akshatg@aiwallah.in";
 const CONTACT_EMAIL = "akshatg@aiwallah.in";
@@ -80,6 +82,7 @@ const Contact = () => {
 
   return (
     <SiteLayout>
+      <Seo {...pageSeo.contact} />
       <PageHero
         eyebrow="Contact"
         title={

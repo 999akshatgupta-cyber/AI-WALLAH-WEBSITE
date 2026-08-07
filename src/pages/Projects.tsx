@@ -3,8 +3,10 @@ import { Link } from "react-router-dom";
 
 import PageHero from "@/components/PageHero";
 import ProjectCard from "@/components/ProjectCard";
+import Seo from "@/components/Seo";
 import SiteLayout from "@/components/SiteLayout";
 import { Button } from "@/components/ui/button";
+import { pageSeo } from "@/lib/seo";
 
 const clientProjects = [
   {
@@ -57,6 +59,7 @@ const otherWork = [
 const Projects = () => {
   return (
     <SiteLayout>
+      <Seo {...pageSeo.projects} />
       <PageHero
         eyebrow="Projects"
         title={

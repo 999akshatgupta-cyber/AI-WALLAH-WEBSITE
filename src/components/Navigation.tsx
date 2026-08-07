@@ -13,6 +13,8 @@ const links = [
   { name: "Contact", path: "/contact" },
 ];
 
+const isLinkActive = (pathname: string, path: string) => pathname === path;
+
 const Navigation = () => {
   const location = useLocation();
   const [isOpen, setIsOpen] = useState(false);
@@ -37,7 +39,7 @@ const Navigation = () => {
 
           <nav className="hidden items-center gap-1 rounded-full border border-white/8 bg-black/10 p-1 lg:flex">
             {links.map((link) => {
-              const isActive = location.pathname === link.path;
+              const isActive = isLinkActive(location.pathname, link.path);
 
               return (
                 <Link
@@ -77,7 +79,7 @@ const Navigation = () => {
           <div className="panel-surface mt-3 rounded-[1.6rem] p-3 lg:hidden">
             <nav className="flex flex-col gap-1">
               {links.map((link) => {
-                const isActive = location.pathname === link.path;
+                const isActive = isLinkActive(location.pathname, link.path);
 
                 return (
                   <Link

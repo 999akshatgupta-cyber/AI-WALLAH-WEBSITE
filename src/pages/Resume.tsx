@@ -2,8 +2,10 @@ import { ArrowRight, Github, Linkedin } from "lucide-react";
 import { Link } from "react-router-dom";
 
 import PageHero from "@/components/PageHero";
+import Seo from "@/components/Seo";
 import SiteLayout from "@/components/SiteLayout";
 import { Button } from "@/components/ui/button";
+import { pageSeo } from "@/lib/seo";
 
 const achievements = [
   {
@@ -79,6 +81,7 @@ const skills = [
 const Resume = () => {
   return (
     <SiteLayout>
+      <Seo {...pageSeo.resume} />
       <PageHero
         eyebrow="Founder"
         title={

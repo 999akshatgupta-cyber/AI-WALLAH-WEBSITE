@@ -2,10 +2,12 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 
 import Hero from "@/components/Hero";
+import Seo from "@/components/Seo";
 import SiteLayout from "@/components/SiteLayout";
 import StatsSection from "@/components/StatsSection";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import { pageSeo } from "@/lib/seo";
 
 const capabilities = [
   {
@@ -121,6 +123,7 @@ const principles = [
 const Home = () => {
   return (
     <SiteLayout>
+      <Seo {...pageSeo.home} />
       <Hero />
 
       <section className="container py-24 sm:py-32">

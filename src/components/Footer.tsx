@@ -5,8 +5,15 @@ import { cn } from "@/lib/utils";
 const footerLinks = [
   { label: "About", path: "/about" },
   { label: "Projects", path: "/projects" },
+  { label: "Solutions", path: "/solutions" },
   { label: "Founder", path: "/resume" },
   { label: "Contact", path: "/contact" },
+];
+
+const solutionLinks = [
+  { label: "AI for CA firms", path: "/ai-for-ca-firms" },
+  { label: "AI for coaching institutes", path: "/ai-for-coaching-institutes" },
+  { label: "AI for customer support", path: "/ai-for-customer-support" },
 ];
 
 interface FooterProps {
@@ -49,10 +56,17 @@ const Footer = ({ className }: FooterProps) => {
             </div>
 
             <div className="space-y-4">
-              <p className="text-xs font-semibold uppercase tracking-[0.24em] text-muted-foreground">What we do</p>
-              <div className="space-y-3 text-sm text-muted-foreground">
-                <p>We sit with the business owner, map their daily workflow, and find where AI can actually save time or money.</p>
-                <p>Then we build and integrate the system end-to-end, customised to how they already work.</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.24em] text-muted-foreground">Solutions</p>
+              <div className="flex flex-col gap-3">
+                {solutionLinks.map((link) => (
+                  <Link
+                    key={link.path}
+                    to={link.path}
+                    className="text-sm font-medium text-foreground transition-colors hover:text-primary"
+                  >
+                    {link.label}
+                  </Link>
+                ))}
               </div>
             </div>
           </div>

@@ -54,11 +54,13 @@ const AnimatedStatCard = ({
   detail,
   active,
 }: Stat & { active: boolean }) => {
-  const [display, setDisplay] = useState(0);
+  // Start at the final value so crawlers / prerender see real numbers, not 0.
+  const [display, setDisplay] = useState(value);
 
   useEffect(() => {
     if (!active) return;
 
+    setDisplay(0);
     let frame = 0;
     const duration = 1500;
     const start = performance.now();

@@ -1,5 +1,7 @@
 import PageHero from "@/components/PageHero";
+import Seo from "@/components/Seo";
 import SiteLayout from "@/components/SiteLayout";
+import { pageSeo } from "@/lib/seo";
 
 const values = [
   {
@@ -43,6 +45,7 @@ const timeline = [
 const About = () => {
   return (
     <SiteLayout>
+      <Seo {...pageSeo.about} />
       <PageHero
         eyebrow="About"
         title={

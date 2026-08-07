@@ -10,6 +10,14 @@ const ENABLE_MOBILE_CONTAIN_MODE = true; // Set to false to revert to 'cover' zo
 
 const getIntroWindow = () => window as Window & { __aiwallahIntroSeen?: boolean };
 
+const shouldSkipIntro = () => {
+  if (typeof window === "undefined" || typeof navigator === "undefined") return false;
+  if (getIntroWindow().__aiwallahIntroSeen) return true;
+  // Skip splash during prerender / headless crawls so static HTML keeps the real H1
+  if (navigator.webdriver) return true;
+  return /HeadlessChrome|Puppeteer|Prerender/i.test(navigator.userAgent);
+};
+
 const heroMetrics = [
   { label: "Focus", value: "Operational friction & custom workflows" },
   { label: "Outcome", value: "Lower costs, higher margins" },
@@ -52,7 +60,7 @@ const currentFramePath = (index: number) => `/sequence/frame_${index.toString().
 
 const Hero = () => {
   const [introPhase, setIntroPhase] = useState<"enter" | "exit" | "done">(
-    typeof window !== "undefined" && getIntroWindow().__aiwallahIntroSeen ? "done" : "enter",
+    typeof window !== "undefined" && shouldSkipIntro() ? "done" : "enter",
   );
   const [isIntroActive, setIsIntroActive] = useState(false);
 
@@ -61,6 +69,11 @@ const Hero = () => {
   const imagesRef = useRef<HTMLImageElement[]>([]);
   const scrollTracker = useRef({ targetFrame: 0, currentFrame: 0 });
   const lastDrawnFrameRef = useRef<number>(-1);
+
+  // Remove static HTML boot cover once React owns the intro
+  useEffect(() => {
+    document.getElementById("boot-intro")?.remove();
+  }, []);
 
   // Intro Sequence Logic
   useEffect(() => {
@@ -284,12 +297,12 @@ const Hero = () => {
           {/* Dark overlay so text is readable over the video */}
           <div className="absolute inset-0 bg-black/40" />
           <div className="relative z-10 px-6 text-center">
-            <h1
+            <p
               className={`text-[clamp(3.5rem,10vw,7.5rem)] font-medium leading-[1.1] tracking-tight text-white transition-all duration-1000 ease-out ${isIntroActive ? "translate-y-0 scale-100 opacity-100" : "translate-y-8 scale-95 opacity-0"
                 }`}
             >
               Hello
-            </h1>
+            </p>
             <p
               className={`mt-4 text-[clamp(1.2rem,3vw,2.5rem)] font-normal tracking-tight text-white/90 transition-all delay-200 duration-1000 ease-out ${isIntroActive ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0"
                 }`}
