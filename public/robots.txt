@@ -28,10 +28,13 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-User-agent: *
+User-agent: Google-Extended
 Allow: /
 
-# Content usage preferences for AI systems (contentsignals.org)
-Content-Signal: ai-train=no, search=yes, ai-input=yes
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: *
+Allow: /
 
 Sitemap: https://aiwallah.in/sitemap.xml
