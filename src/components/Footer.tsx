@@ -24,7 +24,7 @@ const Footer = ({ className }: FooterProps) => {
   const year = new Date().getFullYear();
 
   return (
-    <footer className={cn("relative z-10 mt-24 border-t border-white/10", className)}>
+    <footer className={cn("relative z-10 mt-8 border-t border-white/10 bg-black", className)}>
       <div className="container py-10 sm:py-14">
         <div className="panel-surface rounded-[2rem] p-8 sm:p-10">
           <div className="grid gap-10 lg:grid-cols-[1.15fr_0.7fr_0.7fr]">

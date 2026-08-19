@@ -12,6 +12,7 @@ dist
 dist-ssr
 *.local
 .env
+.gsc-token.json
 
 # Editor directories and files
 .vscode/*
@@ -36,3 +37,4 @@ Recording *.mp4
 .codex_tmp_py/
 *.timestamp-*
 reference_viewer.html
+.gads-token.json

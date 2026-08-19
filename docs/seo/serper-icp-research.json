@@ -1,0 +1,543 @@
+{
+  "account": {
+    "balance": 2454,
+    "rateLimit": 5
+  },
+  "verticals": {
+    "CA firms": {
+      "queries": [
+        {
+          "seed": "ai tools for ca firms",
+          "autocomplete": [
+            "ai tools for ca firms",
+            "ai tools for cpa firms",
+            "ai tools for cfo",
+            "ai tools for case management",
+            "ai tools for cfos",
+            "ai tools for cpas"
+          ],
+          "peopleAlsoAsk": [],
+          "relatedSearches": [],
+          "topCompetitors": [
+            {
+              "title": "6 AI Tools for CA Firms to Boost Efficiency",
+              "link": "https://www.linkedin.com/posts/casanjaykumaragarwal_tech-ai-founders-activity-7417528607125979137-TAvL",
+              "snippet": "1. AI-Driven Ledger Review Systems \u30fb 2. Document Intelligence & OCR Engines \u30fb 3. AI-Based Compliance Trackers. Automated Drafting Assistants"
+            },
+            {
+              "title": "Use Case",
+              "link": "https://ai.icai.org/usecases.php",
+              "snippet": "Payroll Intelligence Platform \u00b7 ForenShastra AI Forensic Accounting & Audit-Intelligence Platform for Chartered Accountants \u00b7 CAUSE \u2013 Chartered Accountant ..."
+            },
+            {
+              "title": "Best AI Tools for Chartered Accountants Every CA Needs",
+              "link": "https://www.aiaccountant.com/blog/best-ai-tools-for-ca-in-india",
+              "snippet": "The best AI tools for chartered accountants in India include AI Accountant, Suvit, Vyapar TaxOne, Ankpal, and global options like Vic.ai and ..."
+            },
+            {
+              "title": "50 AI Tools Every Chartered Accountant Should Know ...",
+              "link": "https://prokhata.com/50-ai-tools-every-chartered-accountant-should-know-2026-guide/?srsltid=AfmBOopDKnqLpLF2AyQbLp1Oqu3I-sFazmP2O_WlozhriW5rR9mQf0Br",
+              "snippet": "1. AI Research and Knowledge Assistants \u00b7 2. AI Tools for Document Analysis and OCR \u00b7 3. AI Accounting and Bookkeeping Tools \u00b7 4. AI Tools for Audit and Risk ..."
+            },
+            {
+              "title": "First AI Tools You Should Use in Your CA Firm (Boost Efficiency & Scale ...",
+              "link": "https://www.reddit.com/r/CharteredAccountants/comments/1ndnhyh/first_ai_tools_you_should_use_in_your_ca_firm/",
+              "snippet": null
+            }
+          ]
+        },
+        {
+          "seed": "ai automation for ca firms",
+          "autocomplete": [
+            "ai automation for ca firms",
+            "ai automation companies",
+            "ai companies in california",
+            "automation companies in california",
+            "ai automotive companies",
+            "ai automation jobs",
+            "ai automation for finance",
+            "ai automation for enterprise"
+          ],
+          "peopleAlsoAsk": [],
+          "relatedSearches": [],
+          "topCompetitors": [
+            {
+              "title": "6 AI Tools for CA Firms to Boost Efficiency",
+              "link": "https://www.linkedin.com/posts/casanjaykumaragarwal_tech-ai-founders-activity-7417528607125979137-TAvL",
+              "snippet": "1. AI-Driven Ledger Review Systems Tools that scan entire ledgers, auto-flag misclassifications, detect unusual entries, and prepare exception ..."
+            },
+            {
+              "title": "Use Case",
+              "link": "https://ai.icai.org/usecases.php",
+              "snippet": "AI-Based Audit Control Tower for CA Firms and Organisations. Practical Framework for Audit Automation. Automation AI-Assisted File Tracking System for CA ..."
+            },
+            {
+              "title": "Best AI Tools for Chartered Accountants Every CA Needs",
+              "link": "https://www.aiaccountant.com/blog/best-ai-tools-for-ca-in-india",
+              "snippet": "The best AI tools for chartered accountants in India include AI Accountant, Suvit, Vyapar TaxOne, Ankpal, and global options like Vic.ai and ..."
+            },
+            {
+              "title": "Top Examples of AI Automation in Chartered Accountancy Firms",
+              "link": "https://taxone.vyapar.com/post/ai-automation-examples-for-ca-firms",
+              "snippet": "Examples of AI-Driven Automation in CA Firms \u00b7 Automated Data Entry and Bookkeeping \u00b7 GST and TDS Reconciliation Automation \u00b7 Audit Support and ..."
+            },
+            {
+              "title": "AI-Powered CA Practice Management Software Case Study",
+              "link": "https://turia.in/articles/practice-management-software-for-ca/",
+              "snippet": "How AI-powered task allocation, predictive analytics, and automated workflows transformed a CA firm's practice management \u2014 a real Turia case study."
+            }
+          ]
+        },
+        {
+          "seed": "gst automation for ca",
+          "autocomplete": [
+            "gst automatic calculation in tally prime",
+            "gst automatic cancellation",
+            "gst automatic calculation in tally",
+            "gst automatic calculation in tally erp 9",
+            "gst rate in automobile industry",
+            "is gst input available on csr expenses",
+            "gst automatic",
+            "gst automation china"
+          ],
+          "peopleAlsoAsk": [],
+          "relatedSearches": [],
+          "topCompetitors": [
+            {
+              "title": "GST Filing Automation Tool for CA Firms Saves Time and ...",
+              "link": "https://www.linkedin.com/posts/v-m-g-keerthivasan-202669292_gst-python-automation-activity-7458061060638691328-Bvd6",
+              "snippet": "Automate GST is evolving into a data audit before it becomes a tax audit. In recent years, GST compliance has shifted from document-based ..."
+            },
+            {
+              "title": "Use Case",
+              "link": "https://ai.icai.org/usecases.php",
+              "snippet": "Basics for CA AI-Powered GST Automation Tools for GST. AI & Audit Automation Find Your Perfect ERP in 10 Minutes. CA Hiring Automation Tool"
+            },
+            {
+              "title": "Top 10 GST Automation Tools in 2025 for GST Compliance",
+              "link": "https://taxone.vyapar.com/post/top-10-gst-automation-tools-in-2025",
+              "snippet": "ClearTax is a favourite among enterprises and CA firms for its robust GST return filing, bulk invoice uploads, and advanced analytics. Its cloud ..."
+            },
+            {
+              "title": "One GST software. Every challenge solved.",
+              "link": "https://cleartax.in/gst",
+              "snippet": "ClearTax GST Software simplifies return filing, billing & reconciliation. Our AI-powered GST solution ensures compliance, maximizes ITC, minimizes errors, ..."
+            },
+            {
+              "title": "AI Powered Automation in GST",
+              "link": "https://www.indore-icai.org/resource_download/1750136119.pdf",
+              "snippet": "AI can revolutionize your GST practice, saving time and enhancing accuracy. numerous day-to-day GST tasks, creating significant time savings and reducing ..."
+            }
+          ]
+        },
+        {
+          "seed": "how to automate gst filing",
+          "autocomplete": [
+            "how to automate gst filing",
+            "how to learn gst return filing",
+            "how to file gst return for small business",
+            "gst filing method",
+            "is gst return filing mandatory",
+            "how to automate taxes",
+            "how to file gst return in india",
+            "how to automate tax preparation"
+          ],
+          "peopleAlsoAsk": [],
+          "relatedSearches": [],
+          "topCompetitors": [
+            {
+              "title": "GST Filing Automation: A Guide to Automate Compliance",
+              "link": "https://webtel.in/Blog/GST-Filing-Automation/3359",
+              "snippet": "In this blog, we will discuss how GST Automation can assist you in maintaining GST compliance with accuracy."
+            },
+            {
+              "title": "Automated GST Filing with GSTMate - apptrop.com",
+              "link": "https://apptrop.com/gstmate/features/automated-gst-filing/",
+              "snippet": "Streamline your GST return process with GSTMate's automated filing feature. Benefit from built-in automation, error detection, and compliance checks to ensure 100% accuracy and effortless GST compliance."
+            },
+            {
+              "title": "GST Automation and Technologies: The Complete Guide",
+              "link": "https://proanalyser.in/gst-automation-technologies-guide/",
+              "snippet": "Explore GST automation and discover how it can enhance efficiency and accuracy in tax compliance for your business."
+            },
+            {
+              "title": "How to Do GST Returns Automatically: Complete GST Return ...",
+              "link": "https://www.taxilla.com/blogs/how-to-do-gst-returns-automatically",
+              "snippet": "Learn how to do GST returns automatically using GST return automation. Discover the step-by-step process to automate GST reconciliation, validation, and return filing for faster compliance."
+            },
+            {
+              "title": "How to Automate GST Compliance in 2024: A Step-by-Step Guide ...",
+              "link": "https://infioffice.com/how-to-automate-gst-compliance-in-2024-a-step-by-step-guide-for-indian-smes/",
+              "snippet": "GST compliance is a major challenge for Indian SMEs. Manual data entry, missed deadlines, and reconciliation errors can result in costly penalties and cash flow disruptions. However, automation can significantly streamline the process. In this guide, we will walk you through a step-by-step approach to automating GST workflows using modern ERP ..."
+            }
+          ]
+        },
+        {
+          "seed": "document automation for chartered accountants",
+          "autocomplete": [
+            "document management system for chartered accountants",
+            "document automation platforms",
+            "document automation for attorneys",
+            "document automation software for lawyers",
+            "document automation for lawyers",
+            "document automation for law firms"
+          ],
+          "peopleAlsoAsk": [],
+          "relatedSearches": [],
+          "topCompetitors": [
+            {
+              "title": "Document Management Module",
+              "link": "https://cacloud.ca.in/document-management-module.html",
+              "snippet": "A document management system can drastically improve the workflow of an CA firm. It eliminates paper dependency, by making documentation and records easily ..."
+            },
+            {
+              "title": "Use Case",
+              "link": "https://ai.icai.org/usecases.php",
+              "snippet": "Accounting & Audit-Intelligence Platform for Chartered Accountants. Risk Scoring and Action Tool. Client Document Analysis System for Chartered Accountants. ..."
+            },
+            {
+              "title": "Document Management System for Chartered Accountants ...",
+              "link": "https://filegenix.in/document-management-system-for-ca/",
+              "snippet": "It simplifies patient record management, ensures compliance, automates workflows, and secures sensitive data\u2014all from one centralized platform. With FileGenix, ..."
+            },
+            {
+              "title": "Top 5 CA Automation AI Software in India (2026 Guide for ...",
+              "link": "https://www.qwikca.in/blog/top-5-ca-automation-ai-software-in-india-2026-guide-for-chartered-accountant-firms",
+              "snippet": "CA automation AI software helps chartered accountant firms automate workflows, manage clients, track compliance deadlines, and improve team ..."
+            },
+            {
+              "title": "Client Document Automation for CA Firms Using Power ...",
+              "link": "https://www.stw-services.com/client-document-automation-ca-firms/",
+              "snippet": "Client document automation helps CA firms save time and reduce manual work. Learn how Power Automate and Google Workspace streamline client document ..."
+            }
+          ]
+        }
+      ]
+    },
+    "Coaching": {
+      "queries": [
+        {
+          "seed": "ai for coaching institutes",
+          "autocomplete": [
+            "ai coaching institutes in hyderabad",
+            "ai coaching institutes in bangalore",
+            "ai coaching institutes",
+            "ai coaching institutes near me",
+            "ai training institutes in hyderabad",
+            "ai training institutes",
+            "ai training institutes in bangalore",
+            "ai training institutes near me"
+          ],
+          "peopleAlsoAsk": [],
+          "relatedSearches": [],
+          "topCompetitors": [
+            {
+              "title": "Using Artificial Intelligence to Enhance Coaching",
+              "link": "https://oxford-review.com/using-artificial-intelligence-to-enhance-coaching-a-new-study/",
+              "snippet": "Artificial intelligence is gaining ground and offering new possibilities for coaching. Whilst many coaches are not using AI yet its use is gaining traction ..."
+            },
+            {
+              "title": "How AI Is Transforming Coaching Institutes?",
+              "link": "https://vidyamandir.com/studyhub/how-ai-is-transforming-coaching-institutes-doubt-solving-analytics-personalised-learning/",
+              "snippet": "Discover how AI is transforming coaching institutes through smart doubt solving, advanced analytics, and personalised learning for better ..."
+            },
+            {
+              "title": "AI Coaching \u2013 Apps on Google Play",
+              "link": "https://play.google.com/store/apps/details?id=co.edvin.uhmkv&hl=en_IN",
+              "snippet": "AI Coaching combines the power of artificial intelligence with expert teaching to offer personalized learning experiences."
+            },
+            {
+              "title": "Coaching and Technology | Innovating the Future of ...",
+              "link": "https://coachingfederation.org/resources/coaching-and-technology/",
+              "snippet": "This group brings together experts in technology, coaching, and standards to shape the application of AI in the profession of coaching. Meet Group ..."
+            },
+            {
+              "title": "Home \u00bb Delhi School Of Artificial Intelligence",
+              "link": "https://dscai.in/",
+              "snippet": "AI skills training for students, Youth & professionals, enabling them to match their peers in emerging tech across G20"
+            }
+          ]
+        },
+        {
+          "seed": "mock test analysis software",
+          "autocomplete": [
+            "mock test analysis software free",
+            "mock test analysis software engineer",
+            "mock test analysis software testing",
+            "mock test analysis software free download",
+            "mock test analysis software",
+            "mock test analysis software interview",
+            "mock test analysis software engineering interview",
+            "mock test analysis software development"
+          ],
+          "peopleAlsoAsk": [],
+          "relatedSearches": [],
+          "topCompetitors": [
+            {
+              "title": "I built a free mock test analysis platform for all of you to use! (Powered by ...",
+              "link": "https://www.reddit.com/r/JEENEETards/comments/1rvf0xw/i_built_a_free_mock_test_analysis_platform_for/",
+              "snippet": "Mock Test Analysis is light weight app for improving exam preparation of students who are preparing for government or other competitive exams."
+            },
+            {
+              "title": "Mock Test Analysis \u2013 Apps on Google Play",
+              "link": "https://play.google.com/store/apps/details?id=com.prnctechdev.testmrk&hl=en_IN",
+              "snippet": "Mock Test Analysis is light weight app for improving exam preparation of students who are preparing for government or other competitive exams."
+            },
+            {
+              "title": "Mock Test Software",
+              "link": "https://www.sbcreationgroup.com/product/mock-test-software",
+              "snippet": "Mock test software is a digital platform designed to facilitate the creation, administration, and evaluation of mock tests or practice exams."
+            },
+            {
+              "title": "MockTestZone: Free AI Mock Tests for UPSC, SSC, IBPS, JEE ...",
+              "link": "https://www.mocktestzone.in/",
+              "snippet": "Free mock tests for UPSC, SSC CGL, IBPS PO, JEE & NEET with AI hints, instant AI explanations and performance analysis. Start now \u2014 no signup required."
+            },
+            {
+              "title": "How to Analyze Mock Test Results Effectively for ...",
+              "link": "https://patamde.com/blog/analyze-mock-test-results-effectively",
+              "snippet": "While manual analysis is beneficial, modern AI-powered platforms can significantly enhance the effectiveness of your mock test review. These ..."
+            }
+          ]
+        },
+        {
+          "seed": "coaching institute automation",
+          "autocomplete": [
+            "coaching institute automation",
+            "coaching institute automation instructor",
+            "coaching institute automations for coaches",
+            "coaching institute automation basics",
+            "coaching institute automationtraining ca",
+            "coaching institute automation for life coaches",
+            "coaching institute automation testing",
+            "coaching institute automation process academy"
+          ],
+          "peopleAlsoAsk": [],
+          "relatedSearches": [],
+          "topCompetitors": [
+            {
+              "title": "Top Plc Training Institutes in Rourkela",
+              "link": "https://www.justdial.com/Rourkela/PLC-Training-Institutes/nct-10949574",
+              "snippet": "These institutes provide a structured curriculum that covers the fundamentals of PLC programming and automation. Students gain in-depth knowledge of PLC ..."
+            },
+            {
+              "title": "AI Automation for Coaching Institute: A Practical Guide",
+              "link": "https://diskwebitsolutions.com/blog/ai-automation-for-coaching-institute-a-practical-guide",
+              "snippet": "Automation is practical AI in your workflows \u2014 chat assistants, document processing, content workflows and integrations that save staff hours."
+            },
+            {
+              "title": "Workflow Automation for Coaching Institutes Explained",
+              "link": "https://proctur.com/blog/workflow-automation-for-coaching-institutes/",
+              "snippet": "At its core, coaching institute workflow automation means using software to handle repetitive tasks automatically. Think of it as a digital ..."
+            },
+            {
+              "title": "GATE Robotics and Automation (RA) Online Coaching",
+              "link": "https://iitiansgateclasses.com/courses/gate-online-coaching/gate-robotics-automation-coaching",
+              "snippet": "At IITians GATE Classes, the Robotics and Automation coaching program focuses on concept clarity, structured syllabus coverage, and exam-oriented preparation."
+            },
+            {
+              "title": "Centre for Automation Technology",
+              "link": "https://www.nitrkl.ac.in/CAT/",
+              "snippet": "Providing comprehensive training programs for officers to enhance their technical skills and knowledge in automation technologies including web"
+            }
+          ]
+        },
+        {
+          "seed": "student performance analytics coaching",
+          "autocomplete": [],
+          "peopleAlsoAsk": [],
+          "relatedSearches": [],
+          "topCompetitors": [
+            {
+              "title": "Student Performance Analytics Software for Schools & ...",
+              "link": "https://logicresearchlabs.com/student-performance-analytics/",
+              "snippet": "Track student progress with advanced analytics. Generate performance graphs, insights, and academic reports for schools and colleges with powerful student ..."
+            },
+            {
+              "title": "Student Academic Performance Analysis \ud83d\udcda\ud83d\udcc8",
+              "link": "https://www.kaggle.com/code/bhartiprasad17/student-academic-performance-analysis",
+              "snippet": "Teachers assign, collect and examine student work all the time to assess student learning and to revise and improve teaching. Ongoing assessment of student ..."
+            },
+            {
+              "title": "Student Performance Analytics and Reporting System",
+              "link": "https://www.linkedin.com/pulse/student-performance-analytics-reporting-system-gummadi-deekshitha-p0wcf",
+              "snippet": "Key Features \u00b7 Admin Dashboard: Enables educators to input and manage student performance data, generate analytical reports, and monitor trends."
+            },
+            {
+              "title": "Students performance analysis using machine learning",
+              "link": "https://ijecs.in/index.php/ijecs/article/view/4996",
+              "snippet": "Modern machine learning techniques create fresh footprints in the education landscape by utilizing predictive analytics for the student's ..."
+            },
+            {
+              "title": "STUDENT PERFORMANCE ANALYSIS",
+              "link": "https://papers.ssrn.com/sol3/Delivery.cfm/5879582.pdf?abstractid=5879582&mirid=1",
+              "snippet": "The Student Performance Analysis System is a data-driven solution designed to evaluate students' academic progress, identify trends, and support informed ..."
+            }
+          ]
+        }
+      ]
+    },
+    "Support / SME ops": {
+      "queries": [
+        {
+          "seed": "ai customer support chatbot india",
+          "autocomplete": [
+            "ai customer support chatbot india free",
+            "ai customer support chatbot indian",
+            "ai customer support chatbot india reddit",
+            "ai customer support chatbot indiana",
+            "ai customer support chatbot india price"
+          ],
+          "peopleAlsoAsk": [],
+          "relatedSearches": [],
+          "topCompetitors": [
+            {
+              "title": "ChatBot.com - The Best AI Chatbot Software for Your Website",
+              "link": "https://www.chatbot.com/",
+              "snippet": "ChatBot.com is an AI chatbot that answers questions, recommends products, and closes sales 24/7. Train it on your website and go live in minutes."
+            },
+            {
+              "title": "A Guide to AI Customer Service Chatbots",
+              "link": "https://www.ibm.com/think/topics/ai-customer-service-chatbots",
+              "snippet": "The best AI customer service chatbots automate support at scale across websites, mobile apps, SMS messaging platforms and social media channels."
+            },
+            {
+              "title": "CoRover - Conversational AI Platform | Enterprise Virtual ...",
+              "link": "https://corover.ai/",
+              "snippet": "Our suite of AI assistants, including voice agents, video agents, and AI chat assistants, offers valuable support to oil and gas companies."
+            },
+            {
+              "title": "The complete guide to customer service chatbots in 2026",
+              "link": "https://www.zendesk.com/service/ai/chatbots-customer-service/",
+              "snippet": "AI customer service chatbots help organizations deliver faster, more scalable support while improving both customer and agent experiences. They provide instant ..."
+            },
+            {
+              "title": "Top 7 Chatbots for Customer Support",
+              "link": "https://www.rezo.ai/our-blogs/top-chatbots-for-customer-support",
+              "snippet": "These customer service chatbots can answer common customer questions, handle support requests like data updates, billing disputes, service ..."
+            }
+          ]
+        },
+        {
+          "seed": "workflow automation for sme india",
+          "autocomplete": [
+            "workflow automation for sme india 2024",
+            "workflow automation for sme india pdf",
+            "workflow automation for sme indian",
+            "workflow automation for sme india github",
+            "workflow automation for sme india to usa"
+          ],
+          "peopleAlsoAsk": [],
+          "relatedSearches": [],
+          "topCompetitors": [
+            {
+              "title": "How Automation Drives Competitiveness for SMEs?",
+              "link": "https://www.suntecindia.com/blog/business-process-automation-for-small-businesses/",
+              "snippet": "This blog will explore how process automation helps MSMEs achieve productivity benchmarks, reduce costs, and scale efficiently."
+            },
+            {
+              "title": "AI-powered automation: Workflows that optimize themselves",
+              "link": "https://landauai.com/resources/knowledge/ai-tools/ai-powered-automation-workflows-that-optimize-themselves/",
+              "snippet": "For SMEs with 20 to 200 employees, this translates into measurable time and cost savings on workflows that currently eat hours of manual effort ..."
+            },
+            {
+              "title": "Workflow Automation Service Provider",
+              "link": "https://dir.indiamart.com/impcat/workflow-automation-service.html",
+              "snippet": "Magebytes provides Workflow Automation Services to help businesses streamline operations, reduce manual tasks, improve efficiency, and increase productivity. We ..."
+            },
+            {
+              "title": "Top 10 Workflow Automation Companies in India",
+              "link": "https://apix-drive.com/en/blog/other/top-10-workflow-automation-companies-in-india",
+              "snippet": "Among the top companies are Zoho, Freshworks, and Kissflow, each known for their comprehensive automation solutions."
+            },
+            {
+              "title": "5 Best AI Powered Business Process Automation ...",
+              "link": "https://ezee.ai/business-process-automation/5-best-ai-powered-business-process-automation-softwares-in-india-2026/",
+              "snippet": "Kissflow is a no-code workflow automation software and low-code application development platform built for teams and SMEs who prioritize speed, ..."
+            }
+          ]
+        },
+        {
+          "seed": "document workflow automation india",
+          "autocomplete": [
+            "document workflow automation in india",
+            "what is automation workflow",
+            "how does workflow automation work",
+            "document workflow automation",
+            "document workflow automation software",
+            "document workflow automation aws",
+            "document automation in sharepoint"
+          ],
+          "peopleAlsoAsk": [],
+          "relatedSearches": [],
+          "topCompetitors": [
+            {
+              "title": "Document Workflow Automation: Benefits Beyond Speed",
+              "link": "https://sharedocsdms.com/blogs/5939455618660009256-document-workflow-automation-benefits-beyond-speed",
+              "snippet": "India's most trusted Enterprise Content Management (ECM) platform \u2014 combining document management, workflow automation and process intelligence ..."
+            },
+            {
+              "title": "Document Workflow Automation: Improve Productivity and ...",
+              "link": "https://computhink.com/blog/document-workflow-automation-how-it-transforms-productivity-and-control/",
+              "snippet": "Document workflow automation refers to the use of predefined rules and logic within a document management system to route documents through ..."
+            },
+            {
+              "title": "Simplify Your Document Workflow with Automation Solutions",
+              "link": "https://factoryx.in/document-workflow/",
+              "snippet": "Increase efficiency and reduce errors with FactoryX's document workflow automation system, built for Indian businesses across various sectors."
+            },
+            {
+              "title": "What is Document Workflow Automation?",
+              "link": "https://www.llamaindex.ai/glossary/document-workflow-automation",
+              "snippet": "Document workflow automation is the process of using software to automatically route, process, approve, and store documents without manual intervention."
+            },
+            {
+              "title": "What is document workflow automation? Tools, features ...",
+              "link": "https://www.templafy.com/document-workflow-automation/",
+              "snippet": "Document workflow automation controls how documents are created, reviewed, approved, and stored. Instead of manually sending files around for ..."
+            }
+          ]
+        },
+        {
+          "seed": "ai automation for small business india",
+          "autocomplete": [
+            "ai automation for small business indianapolis",
+            "ai automation for small business indiana",
+            "ai automation for small business indian",
+            "ai automation for small business india 2024",
+            "ai automation for small business indianapolis indiana"
+          ],
+          "peopleAlsoAsk": [],
+          "relatedSearches": [],
+          "topCompetitors": [
+            {
+              "title": "AI Tools for Small Business | Google Workspace with Gemini",
+              "link": "https://workspace.google.com/resources/ai-for-small-business/",
+              "snippet": "Google Workspace with Gemini can help you scale your small business. Transform efficiency into growth by automating customer service, generating marketing ..."
+            },
+            {
+              "title": "AI for Small Business India: Affordable Automation ...",
+              "link": "https://proeffico.ai/blog/ai-for-small-business-india-affordable-automation-strategies-for-msmes/",
+              "snippet": "Discover affordable AI automation strategies for MSMEs and small businesses in India. Learn how AI chatbots, workflow automation, ..."
+            },
+            {
+              "title": "AI Automation for Small Businesses in India",
+              "link": "https://aircoding.in/ai-automation-small-business-india",
+              "snippet": "Affordable AI automation solutions designed for Indian small businesses in Coimbatore, Chennai, and across Tamil Nadu. Save time, reduce costs, ..."
+            },
+            {
+              "title": "AI Automation for Small Businesses - Loopdock",
+              "link": "https://loopdock.in/blog/ai-automation-for-small-business",
+              "snippet": "Learn how AI automation helps small businesses reduce manual work, automate workflows, improve customer support, and scale operations ..."
+            },
+            {
+              "title": "How AI Agents Are Transforming Small Business ...",
+              "link": "https://thecodelab.in/how-ai-agents-are-transforming-small-business-operations-in-india/",
+              "snippet": "Indian small and medium businesses are using custom AI agents to cut costs, automate operations and. Monthly running cost: \u20b925,000 - \u20b980,000 ..."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

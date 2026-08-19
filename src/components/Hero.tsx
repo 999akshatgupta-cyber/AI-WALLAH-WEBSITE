@@ -13,6 +13,7 @@ const getIntroWindow = () => window as Window & { __aiwallahIntroSeen?: boolean 
 const shouldSkipIntro = () => {
   if (typeof window === "undefined" || typeof navigator === "undefined") return false;
   if (getIntroWindow().__aiwallahIntroSeen) return true;
+  if (new URLSearchParams(window.location.search).has("skipIntro")) return true;
   // Skip splash during prerender / headless crawls so static HTML keeps the real H1
   if (navigator.webdriver) return true;
   return /HeadlessChrome|Puppeteer|Prerender/i.test(navigator.userAgent);
@@ -313,72 +314,88 @@ const Hero = () => {
         </section>
       )}
 
-      {/* Top Hook Section: The Catchy Text Hero */}
-      <section className="relative flex min-h-[100svh] items-center justify-center overflow-hidden bg-black pt-32 pb-20">
-        {/* Abstract Background Grid & Glows */}
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"></div>
-        <div className="absolute left-1/2 top-0 -z-10 h-[500px] w-[500px] max-w-full -translate-x-1/2 rounded-full bg-primary/20 opacity-30 blur-[120px]"></div>
-        <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-black to-transparent pointer-events-none z-10"></div>
+      {/* Top Hook Section: cinematic photo + centered copy */}
+      <section className="relative -mt-28 h-[100dvh] overflow-hidden bg-black sm:-mt-32">
+        <div className="absolute inset-0 z-0" aria-hidden="true">
+          <img
+            src="/hero/hero-background.jpg"
+            alt=""
+            width={1536}
+            height={1024}
+            fetchPriority="high"
+            decoding="async"
+            className="absolute inset-0 h-full w-full object-cover object-center"
+          />
+          <div className="absolute inset-0 bg-black/20" />
+          <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-black/50 to-transparent" />
+          <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-black/70 to-transparent" />
+        </div>
 
-        <div className="container relative z-20 flex flex-col items-center text-center">
-          {/* Badge */}
-          <div className="animate-in fade-in slide-in-from-bottom-8 duration-700 ease-out" style={{ animationDelay: '100ms' }}>
-            <span className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-primary backdrop-blur-md">
-              <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-75"></span>
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-primary"></span>
+        <div className="container relative z-20 flex h-full flex-col items-center justify-center px-4 pt-24 pb-8 text-center sm:pt-28">
+          <div className="flex w-full max-w-4xl flex-col items-center">
+            <div className="animate-in fade-in slide-in-from-bottom-8 duration-700 ease-out" style={{ animationDelay: "100ms" }}>
+              <span className="inline-flex items-center gap-2 rounded-full border border-primary/35 bg-black/35 px-4 py-1.5 text-[0.68rem] font-semibold uppercase tracking-[0.22em] text-primary backdrop-blur-sm">
+                <span className="relative flex h-2 w-2">
+                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-75" />
+                  <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
+                </span>
+                AI for Indian SMEs
               </span>
-              AI for Indian SMEs
-            </span>
+            </div>
+
+            <h1
+              className="mt-7 max-w-[18ch] text-[clamp(2.4rem,6vw,4.6rem)] font-bold leading-[1.08] tracking-tight text-white text-balance drop-shadow-[0_2px_24px_rgba(0,0,0,0.55)] animate-in fade-in slide-in-from-bottom-10 duration-700 ease-out"
+              style={{ animationDelay: "250ms" }}
+            >
+              Automate up to{" "}
+              <span className="text-primary">80%</span>
+              <br />
+              of your repetitive work with AI.
+            </h1>
+
+            <p
+              className="mt-6 max-w-[40rem] text-[clamp(1rem,1.7vw,1.2rem)] leading-relaxed text-white/90 text-pretty drop-shadow-[0_2px_16px_rgba(0,0,0,0.55)] animate-in fade-in slide-in-from-bottom-8 duration-700 ease-out"
+              style={{ animationDelay: "400ms" }}
+            >
+              Stop paying humans to do robot work like data entry, repetitive emails, and clicking buttons. We build custom AI systems that run these operations automatically, so your team can focus on growth.
+            </p>
           </div>
 
-          {/* Main Headline — website tagline */}
-          <h1 className="mt-8 max-w-[18ch] sm:max-w-[22ch] text-[clamp(2.5rem,8vw,6rem)] font-bold leading-[1.08] tracking-tight text-white animate-in fade-in slide-in-from-bottom-10 duration-700 ease-out drop-shadow-lg text-balance" style={{ animationDelay: '250ms' }}>
-            Automate up to{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-primary/80 to-primary/50">80%</span>
-            <br />
-            of your repetitive work
-            <br />
-            with AI.
-          </h1>
-
-          {/* Subheadline */}
-          <p className="mt-8 max-w-[48rem] text-[clamp(1.1rem,2.5vw,1.3rem)] leading-relaxed text-zinc-400 animate-in fade-in slide-in-from-bottom-8 duration-700 ease-out text-pretty" style={{ animationDelay: '400ms' }}>
-            Stop paying humans to do robot work like data entry, repetitive emails, and clicking buttons. We build custom AI systems that run these operations automatically, so your team can focus on growth.
-          </p>
-
-          {/* CTA Buttons */}
-          <div className="mt-12 flex flex-col sm:flex-row w-full sm:w-auto px-4 sm:px-0 flex-wrap items-center justify-center gap-3 sm:gap-5 animate-in fade-in slide-in-from-bottom-6 duration-700 ease-out" style={{ animationDelay: '550ms' }}>
-            <Button asChild size="lg" className="group w-full sm:w-auto h-auto py-3.5 sm:py-0 sm:h-14 px-4 sm:px-8 text-xs sm:text-base font-semibold shadow-[0_0_20px_rgba(var(--primary),0.25)] hover:shadow-[0_0_35px_rgba(var(--primary),0.45)] transition-all duration-300">
+          <div
+            className="mt-10 flex w-full max-w-xl flex-col items-center gap-3 sm:max-w-none sm:flex-row sm:justify-center sm:gap-4 animate-in fade-in slide-in-from-bottom-6 duration-700 ease-out"
+            style={{ animationDelay: "550ms" }}
+          >
+            <Button asChild size="lg" className="group h-auto w-full py-3.5 sm:h-14 sm:w-auto sm:py-0">
               <Link to="/contact" className="flex items-center justify-center text-center whitespace-normal">
                 HOW IT WORKS / BOOK A FREE AUDIT
-                <ArrowRight className="h-4 w-4 shrink-0 ml-2 transition-transform group-hover:translate-x-1" />
+                <ArrowRight className="ml-2 h-4 w-4 shrink-0 transition-transform group-hover:translate-x-1" />
               </Link>
             </Button>
 
-            <Button asChild size="lg" variant="outline" className="w-full sm:w-auto h-12 sm:h-14 px-8 text-sm sm:text-base border-white/10 bg-white/5 hover:bg-white/10 hover:text-white transition-all duration-300 backdrop-blur-sm">
+            <Button asChild size="lg" variant="outline" className="h-12 w-full border-white/25 bg-black/25 text-white hover:bg-white/10 hover:text-white sm:h-14 sm:w-auto">
               <Link to="/about">HOW WE WORK</Link>
             </Button>
           </div>
+
+          <p className="mt-8 max-w-lg text-[0.78rem] leading-relaxed text-white/70 animate-in fade-in duration-700 ease-out" style={{ animationDelay: "700ms" }}>
+            If we can&apos;t save you time or money, we won&apos;t pitch you a build.
+          </p>
         </div>
       </section>
 
-      {/* Main Hero that scrubs canvas on scroll */}
-      <div ref={containerRef} className="relative h-[250vh]">
-        {/* Sticky Container */}
-        <div className="sticky top-0 h-[100svh] w-full overflow-hidden flex items-end bg-black">
+      <div className="black-band" aria-hidden="true" />
 
-          {/* Canvas WebGL/2D Background — z-[5] so it sits ABOVE the default stacking but below overlays */}
+      {/* Main Hero that scrubs canvas on scroll */}
+      <div ref={containerRef} className="relative h-[250vh] bg-black">
+        {/* Sticky Container */}
+        <div className="sticky top-0 flex h-[100svh] w-full items-end overflow-hidden bg-black">
           <canvas
             ref={canvasRef}
-            className="absolute inset-0 z-[5] pointer-events-none"
+            className="pointer-events-none absolute inset-0 z-[5] polish-y"
           />
 
-          {/* Gentle fade ONLY at top so it transitions smoothly from the text section above */}
-          <div className="absolute top-0 left-0 right-0 h-24 z-[6] bg-gradient-to-b from-black/70 to-transparent pointer-events-none" />
-
-          {/* Bottom gradient — blends into the dock smoothly */}
-          <div className="absolute bottom-0 left-0 right-0 h-40 z-[6] bg-gradient-to-t from-black/80 to-transparent pointer-events-none" />
+          <div className="pointer-events-none absolute inset-x-0 top-0 z-[6] h-[32%] bg-gradient-to-b from-black via-black/80 to-transparent" />
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[6] h-[38%] bg-gradient-to-t from-black via-black/85 to-transparent" />
 
           {/* Compact Bottom Dock — frosted glass bar with key info */}
           <div className="hero-dock relative z-[7] w-full pb-8 pt-6 px-4 sm:px-8">
@@ -417,66 +434,64 @@ const Hero = () => {
         </div>
       </div>
 
-      {/* Service Panels — Full-width section below the animation */}
-      <section className="relative bg-black py-20 sm:py-28">
-        {/* Subtle top glow connecting to the animation */}
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] max-w-full h-[200px] bg-primary/10 blur-[100px] rounded-full pointer-events-none" />
+      <div className="black-band" aria-hidden="true" />
 
+      {/* Scene: three things + cinematic still as one unit */}
+      <section className="relative bg-black py-20 sm:py-28">
         <div className="container relative z-10">
-          <div className="flex items-start justify-between gap-4 mb-10">
+          <div className="mb-10 flex items-start justify-between gap-4">
             <div>
               <p className="text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-primary">
                 What we build
               </p>
-              <h2 className="mt-3 text-3xl sm:text-4xl font-semibold tracking-[-0.04em] text-white">
+              <h2 className="mt-3 text-3xl font-semibold tracking-[-0.04em] text-white sm:text-4xl">
                 Three things, mostly.
               </h2>
             </div>
-            <div className="hidden rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-[0.66rem] font-semibold uppercase tracking-[0.18em] text-primary sm:block self-start mt-2">
+            <div className="mt-2 hidden self-start rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-[0.66rem] font-semibold uppercase tracking-[0.18em] text-primary sm:block">
               workflow-first
             </div>
           </div>
+        </div>
 
-          <div className="hazard-stripe rounded-[1.4rem] px-5 py-4 text-sm leading-6 tracking-tight shadow-[0_14px_40px_hsl(var(--primary)/0.18)] mb-10">
-            We don't sell AI just because it's the new thing. We sit with your business, see how the work actually flows, and only build where it will save you real time or money.
+        <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
+          <div className="relative overflow-hidden bg-black" style={{ aspectRatio: "1536 / 1024" }}>
+            <img
+              src="/hero/second-hero.jpg?v=3"
+              alt=""
+              width={1536}
+              height={1024}
+              className="polish-vignette h-full w-full object-cover object-center"
+            />
           </div>
 
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {heroPanels.map((panel) => (
-              <div
+          <div className="divide-y divide-white/10">
+            {heroPanels.map((panel, index) => (
+              <article
                 key={panel.title}
-                className="group flex flex-col overflow-hidden rounded-[1.6rem] border border-white/8 bg-white/[0.03] transition-all duration-300 hover:bg-white/[0.08] hover:border-white/20 hover:-translate-y-1"
+                className="grid items-center gap-8 py-12 md:grid-cols-2 md:gap-14 md:py-16"
               >
-                <div className="relative aspect-[16/9] overflow-hidden bg-black">
+                <div className={index % 2 === 1 ? "md:order-2" : undefined}>
+                  <p className="text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-primary">
+                    {panel.exampleLabel}
+                  </p>
+                  <h3 className="mt-4 flex items-center gap-3 text-2xl font-semibold tracking-[-0.03em] text-white">
+                    <panel.icon className="h-5 w-5 shrink-0 text-primary" />
+                    {panel.title}
+                  </h3>
+                  <p className="mt-4 text-sm leading-7 text-white/60 text-pretty">{panel.description}</p>
+                  <p className="mt-5 text-sm leading-7 text-white/80 text-pretty">{panel.example}</p>
+                </div>
+
+                <div className="relative aspect-[16/10] overflow-hidden bg-black">
                   <img
                     src={panel.image}
                     alt={panel.title}
                     loading="lazy"
-                    className={`h-full w-full object-cover transition-transform duration-700 group-hover:scale-105 ${panel.imagePosition ?? "object-center"}`}
+                    className={`h-full w-full object-cover polish-vignette ${panel.imagePosition ?? "object-center"}`}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
                 </div>
-
-                <div className="flex flex-1 flex-col p-6">
-                  <div className="flex flex-col gap-4">
-                    <div className="grid h-12 w-12 shrink-0 place-items-center rounded-[1rem] border border-primary/20 bg-primary/10 text-primary transition-transform duration-300 group-hover:scale-110">
-                      <panel.icon className="h-5 w-5" />
-                    </div>
-
-                    <div className="space-y-2">
-                      <h3 className="text-xl font-semibold tracking-[-0.03em] text-white">{panel.title}</h3>
-                      <p className="text-sm leading-7 text-zinc-400">{panel.description}</p>
-                    </div>
-                  </div>
-
-                  <div className="mt-6 flex-grow rounded-[1.1rem] border border-white/8 bg-black/40 p-5">
-                    <p className="text-[0.62rem] font-semibold uppercase tracking-[0.18em] text-primary">
-                      {panel.exampleLabel}
-                    </p>
-                    <p className="mt-3 text-sm leading-7 text-zinc-300">{panel.example}</p>
-                  </div>
-                </div>
-              </div>
+              </article>
             ))}
           </div>
         </div>
