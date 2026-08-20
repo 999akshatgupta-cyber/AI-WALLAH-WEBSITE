@@ -318,13 +318,21 @@ const Hero = () => {
       <section className="relative -mt-28 h-[100dvh] overflow-hidden bg-black sm:-mt-32">
         <div className="absolute inset-0 z-0" aria-hidden="true">
           <img
+            src="/hero/hero-background-portrait.jpg?v=2"
+            alt=""
+            width={941}
+            height={1672}
+            fetchPriority="high"
+            decoding="async"
+            className="absolute inset-0 h-full w-full object-cover object-[42%_center] lg:hidden"
+          />
+          <img
             src="/hero/hero-background.jpg"
             alt=""
             width={1536}
             height={1024}
-            fetchPriority="high"
             decoding="async"
-            className="absolute inset-0 h-full w-full object-cover object-center"
+            className="absolute inset-0 hidden h-full w-full object-cover object-center lg:block"
           />
           <div className="absolute inset-0 bg-black/20" />
           <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-black/50 to-transparent" />
@@ -437,35 +445,51 @@ const Hero = () => {
       <div className="black-band" aria-hidden="true" />
 
       {/* Scene: three things + cinematic still as one unit */}
-      <section className="relative bg-black py-20 sm:py-28">
-        <div className="container relative z-10">
-          <div className="mb-10 flex items-start justify-between gap-4">
-            <div>
-              <p className="text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-primary">
-                What we build
-              </p>
-              <h2 className="mt-3 text-3xl font-semibold tracking-[-0.04em] text-white sm:text-4xl">
-                Three things, mostly.
-              </h2>
+      <section className="relative bg-black lg:py-28">
+        <div className="relative min-h-[100dvh] overflow-hidden bg-black lg:min-h-0 lg:overflow-visible">
+          <img
+            src="/hero/second-hero-portrait.jpg"
+            alt=""
+            width={682}
+            height={1024}
+            decoding="async"
+            className="absolute inset-0 h-full w-full object-cover object-[center_42%] lg:hidden"
+          />
+          <div className="pointer-events-none absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-black to-transparent lg:hidden" />
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-black to-transparent lg:hidden" />
+
+          <div className="container relative z-10 pt-16 lg:pt-0">
+            <div className="mb-10 flex items-start justify-between gap-4">
+              <div>
+                <p className="text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-primary">
+                  What we build
+                </p>
+                <h2 className="mt-3 text-3xl font-semibold tracking-[-0.04em] text-white sm:text-4xl">
+                  Three things, mostly.
+                </h2>
+              </div>
+              <div className="mt-2 hidden self-start rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-[0.66rem] font-semibold uppercase tracking-[0.18em] text-primary lg:block">
+                workflow-first
+              </div>
             </div>
-            <div className="mt-2 hidden self-start rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-[0.66rem] font-semibold uppercase tracking-[0.18em] text-primary sm:block">
-              workflow-first
+          </div>
+
+          <div className="relative mx-auto hidden max-w-6xl px-6 lg:block">
+            <div className="relative overflow-hidden bg-black lg:aspect-[1536/1024]">
+              <img
+                src="/hero/second-hero.jpg?v=4"
+                alt=""
+                width={1536}
+                height={1024}
+                decoding="async"
+                className="h-full w-full object-cover object-center"
+              />
             </div>
           </div>
         </div>
 
-        <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
-          <div className="relative overflow-hidden bg-black" style={{ aspectRatio: "1536 / 1024" }}>
-            <img
-              src="/hero/second-hero.jpg?v=3"
-              alt=""
-              width={1536}
-              height={1024}
-              className="polish-vignette h-full w-full object-cover object-center"
-            />
-          </div>
-
-          <div className="divide-y divide-white/10">
+        <div className="relative mx-auto max-w-6xl px-0 sm:px-6">
+          <div className="divide-y divide-white/10 px-4 sm:px-0">
             {heroPanels.map((panel, index) => (
               <article
                 key={panel.title}
