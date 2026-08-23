@@ -2,6 +2,7 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 
 import Hero from "@/components/Hero";
+import LocalPreviewPanel from "@/components/LocalPreviewPanel";
 import Seo from "@/components/Seo";
 import SiteLayout from "@/components/SiteLayout";
 import StatsSection from "@/components/StatsSection";
@@ -115,11 +116,12 @@ const Home = () => {
     <SiteLayout>
       <Seo {...pageSeo.home} />
       <Hero />
+      {import.meta.env.DEV && <LocalPreviewPanel />}
 
       <div className="black-band" aria-hidden="true" />
 
       {/* ── CORE PROBLEM ───────────────────────────────────────────── */}
-      <section className="container py-16 sm:py-24 font-sans">
+      <section data-lp-section="core" className="container py-16 sm:py-24 font-sans">
         {/* Centered heading */}
         <div className="text-center mb-16 space-y-5">
           <span className="eyebrow">The Core Problem</span>
@@ -176,12 +178,14 @@ const Home = () => {
 
       <div className="black-band" aria-hidden="true" />
 
-      <StatsSection />
+      <div data-lp-section="stats">
+        <StatsSection />
+      </div>
 
       <div className="black-band" aria-hidden="true" />
 
       {/* ── OUR SERVICES / FEATURED CASES ─────────────────────────── */}
-      <section className="bg-black py-16 font-sans sm:py-24">
+      <section data-lp-section="services" className="bg-black py-16 font-sans sm:py-24">
         <div className="container mb-16 space-y-4 text-center">
           <h2 className="display-title text-[clamp(3rem,8vw,7rem)] font-semibold leading-[1] tracking-tight text-foreground">
             Our <span className="accent-word">services</span>
@@ -242,7 +246,7 @@ const Home = () => {
 
       <div className="black-band" aria-hidden="true" />
 
-      <section className="container py-16 sm:py-24">
+      <section data-lp-section="process" className="container py-16 sm:py-24">
         <div className="mb-10 max-w-3xl space-y-4">
           <span className="eyebrow">The Integration Process</span>
           <h2 className="display-title max-w-3xl text-[clamp(2rem,4.2vw,3.25rem)] font-semibold leading-[1.15] tracking-tight text-foreground text-balance">
@@ -273,7 +277,7 @@ const Home = () => {
 
       <div className="black-band" aria-hidden="true" />
 
-      <section className="container py-16 sm:py-24">
+      <section data-lp-section="think" className="container py-16 sm:py-24">
         <div className="grid gap-5 xl:grid-cols-[minmax(0,0.95fr)_minmax(320px,1.05fr)]">
           <article className="panel-surface rounded-[2rem] p-8 sm:p-10">
             <span className="eyebrow">How we think about it</span>

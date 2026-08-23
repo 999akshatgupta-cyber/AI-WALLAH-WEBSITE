@@ -314,9 +314,9 @@ const Hero = () => {
         </section>
       )}
 
-      {/* Top Hook Section: cinematic photo + centered copy */}
-      <section className="relative -mt-28 h-[100dvh] overflow-hidden bg-black sm:-mt-32">
-        <div className="absolute inset-0 z-0" aria-hidden="true">
+      {/* Top Hook Section: full-bleed still, type on a local veil */}
+      <section data-lp-section="hook" className="relative -mt-28 h-[100dvh] overflow-hidden bg-black sm:-mt-32">
+        <div data-lp-part="still" className="absolute inset-0 z-0" aria-hidden="true">
           <img
             src="/hero/hero-background-portrait.jpg?v=2"
             alt=""
@@ -324,7 +324,7 @@ const Hero = () => {
             height={1672}
             fetchPriority="high"
             decoding="async"
-            className="absolute inset-0 h-full w-full object-cover object-[42%_center] lg:hidden"
+            className="lp-hero-still absolute inset-0 h-full w-full object-cover object-[42%_center] lg:hidden"
           />
           <img
             src="/hero/hero-background.jpg"
@@ -332,16 +332,34 @@ const Hero = () => {
             width={1536}
             height={1024}
             decoding="async"
-            className="absolute inset-0 hidden h-full w-full object-cover object-center lg:block"
+            className="lp-hero-still absolute inset-0 hidden h-full w-full object-cover object-center lg:block"
           />
-          <div className="absolute inset-0 bg-black/20" />
-          <div className="absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-black/50 to-transparent" />
-          <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-black/70 to-transparent" />
+          <div className="absolute inset-0 bg-black" style={{ opacity: "var(--lp-overlay)" }} />
+          <div
+            className="absolute inset-0"
+            style={{
+              background:
+                "radial-gradient(ellipse 70% 60% at 50% 45%, rgb(0 0 0 / var(--lp-radial)) 0%, transparent 72%)",
+            }}
+          />
+          <div
+            className="absolute inset-x-0 top-0 h-32"
+            style={{ background: "linear-gradient(to bottom, rgb(0 0 0 / var(--lp-edge-top)), transparent)" }}
+          />
+          <div
+            className="absolute inset-x-0 bottom-0 h-28"
+            style={{ background: "linear-gradient(to top, rgb(0 0 0 / var(--lp-edge-bottom)), transparent)" }}
+          />
         </div>
 
         <div className="container relative z-20 flex h-full flex-col items-center justify-center px-4 pt-24 pb-8 text-center sm:pt-28">
-          <div className="flex w-full max-w-4xl flex-col items-center">
-            <div className="animate-in fade-in slide-in-from-bottom-8 duration-700 ease-out" style={{ animationDelay: "100ms" }}>
+          <div className="relative flex w-full max-w-4xl flex-col items-center">
+            <div
+              aria-hidden="true"
+              className="lp-copy-veil pointer-events-none absolute -inset-x-6 -inset-y-8 rounded-[3rem] sm:-inset-x-20 sm:-inset-y-12"
+            />
+
+            <div className="relative animate-in fade-in slide-in-from-bottom-8 duration-700 ease-out" style={{ animationDelay: "100ms" }}>
               <span className="inline-flex items-center gap-2 rounded-full border border-primary/35 bg-black/35 px-4 py-1.5 text-[0.68rem] font-semibold uppercase tracking-[0.22em] text-primary backdrop-blur-sm">
                 <span className="relative flex h-2 w-2">
                   <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-75" />
@@ -352,7 +370,8 @@ const Hero = () => {
             </div>
 
             <h1
-              className="mt-7 max-w-[18ch] text-[clamp(2.4rem,6vw,4.6rem)] font-bold leading-[1.08] tracking-tight text-white text-balance drop-shadow-[0_2px_24px_rgba(0,0,0,0.55)] animate-in fade-in slide-in-from-bottom-10 duration-700 ease-out"
+              data-lp-part="headline"
+              className="lp-hero-copy relative mt-7 max-w-[18ch] text-[clamp(2.4rem,6vw,4.6rem)] font-extrabold leading-[1.08] tracking-tight text-white text-balance animate-in fade-in slide-in-from-bottom-10 duration-700 ease-out"
               style={{ animationDelay: "250ms" }}
             >
               Automate up to{" "}
@@ -362,7 +381,8 @@ const Hero = () => {
             </h1>
 
             <p
-              className="mt-6 max-w-[40rem] text-[clamp(1rem,1.7vw,1.2rem)] leading-relaxed text-white/90 text-pretty drop-shadow-[0_2px_16px_rgba(0,0,0,0.55)] animate-in fade-in slide-in-from-bottom-8 duration-700 ease-out"
+              data-lp-part="subhead"
+              className="lp-hero-copy relative mt-6 max-w-[40rem] text-[clamp(1rem,1.7vw,1.2rem)] font-medium leading-relaxed text-white text-pretty animate-in fade-in slide-in-from-bottom-8 duration-700 ease-out"
               style={{ animationDelay: "400ms" }}
             >
               Stop paying humans to do robot work like data entry, repetitive emails, and clicking buttons. We build custom AI systems that run these operations automatically, so your team can focus on growth.
@@ -370,7 +390,8 @@ const Hero = () => {
           </div>
 
           <div
-            className="mt-10 flex w-full max-w-xl flex-col items-center gap-3 sm:max-w-none sm:flex-row sm:justify-center sm:gap-4 animate-in fade-in slide-in-from-bottom-6 duration-700 ease-out"
+            data-lp-part="actions"
+            className="relative mt-10 flex w-full max-w-xl flex-col items-center gap-3 sm:max-w-none sm:flex-row sm:justify-center sm:gap-4 animate-in fade-in slide-in-from-bottom-6 duration-700 ease-out"
             style={{ animationDelay: "550ms" }}
           >
             <Button asChild size="lg" className="group h-auto w-full py-3.5 sm:h-14 sm:w-auto sm:py-0">
@@ -380,12 +401,12 @@ const Hero = () => {
               </Link>
             </Button>
 
-            <Button asChild size="lg" variant="outline" className="h-12 w-full border-white/25 bg-black/25 text-white hover:bg-white/10 hover:text-white sm:h-14 sm:w-auto">
+            <Button asChild size="lg" variant="outline" className="h-12 w-full border-white/35 bg-black/30 text-white hover:bg-white/10 hover:text-white sm:h-14 sm:w-auto">
               <Link to="/about">HOW WE WORK</Link>
             </Button>
           </div>
 
-          <p className="mt-8 max-w-lg text-[0.78rem] leading-relaxed text-white/70 animate-in fade-in duration-700 ease-out" style={{ animationDelay: "700ms" }}>
+          <p data-lp-part="risk" className="lp-hero-copy relative mt-8 max-w-lg text-[0.78rem] leading-relaxed text-white/85 animate-in fade-in duration-700 ease-out" style={{ animationDelay: "700ms" }}>
             If we can&apos;t save you time or money, we won&apos;t pitch you a build.
           </p>
         </div>
@@ -394,7 +415,7 @@ const Hero = () => {
       <div className="black-band" aria-hidden="true" />
 
       {/* Main Hero that scrubs canvas on scroll */}
-      <div ref={containerRef} className="relative h-[250vh] bg-black">
+      <div data-lp-section="canvas" ref={containerRef} className="relative h-[250vh] bg-black">
         {/* Sticky Container */}
         <div className="sticky top-0 flex h-[100svh] w-full items-end overflow-hidden bg-black">
           <canvas
@@ -445,7 +466,7 @@ const Hero = () => {
       <div className="black-band" aria-hidden="true" />
 
       {/* Scene: three things + cinematic still as one unit */}
-      <section className="relative bg-black lg:py-28">
+      <section data-lp-section="three" className="relative bg-black lg:py-28">
         <div className="relative min-h-[100dvh] overflow-hidden bg-black lg:min-h-0 lg:overflow-visible">
           <img
             src="/hero/second-hero-portrait.jpg"
@@ -453,8 +474,9 @@ const Hero = () => {
             width={682}
             height={1024}
             decoding="async"
-            className="absolute inset-0 h-full w-full object-cover object-[center_42%] lg:hidden"
+            className="lp-second-still absolute inset-0 h-full w-full object-cover object-[center_42%] lg:hidden"
           />
+          <div className="absolute inset-0 bg-black lg:hidden" style={{ opacity: "var(--lp-second-overlay)" }} />
           <div className="pointer-events-none absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-black to-transparent lg:hidden" />
           <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-black to-transparent lg:hidden" />
 
@@ -482,8 +504,9 @@ const Hero = () => {
                 width={1536}
                 height={1024}
                 decoding="async"
-                className="h-full w-full object-cover object-center"
+                className="lp-second-still h-full w-full object-cover object-center"
               />
+              <div className="absolute inset-0 bg-black" style={{ opacity: "var(--lp-second-overlay)" }} />
             </div>
           </div>
         </div>
