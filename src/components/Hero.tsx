@@ -371,21 +371,20 @@ const Hero = () => {
 
             <h1
               data-lp-part="headline"
-              className="lp-hero-copy relative mt-7 max-w-[18ch] text-[clamp(2.4rem,6vw,4.6rem)] font-extrabold leading-[1.08] tracking-tight text-white text-balance animate-in fade-in slide-in-from-bottom-10 duration-700 ease-out"
+              className="lp-hero-copy relative mt-7 text-[clamp(2.8rem,7vw,5.4rem)] font-extrabold leading-[0.96] tracking-tight text-white animate-in fade-in slide-in-from-bottom-10 duration-700 ease-out"
               style={{ animationDelay: "250ms" }}
             >
-              Automate up to{" "}
-              <span className="text-primary">80%</span>
+              Automate more.
               <br />
-              of your repetitive work with AI.
+              Grow <span className="text-primary">faster.</span>
             </h1>
 
             <p
               data-lp-part="subhead"
-              className="lp-hero-copy relative mt-6 max-w-[40rem] text-[clamp(1rem,1.7vw,1.2rem)] font-medium leading-relaxed text-white text-pretty animate-in fade-in slide-in-from-bottom-8 duration-700 ease-out"
+              className="lp-hero-copy relative mt-6 max-w-[34rem] text-[clamp(1rem,1.7vw,1.2rem)] font-medium leading-relaxed text-white text-pretty animate-in fade-in slide-in-from-bottom-8 duration-700 ease-out"
               style={{ animationDelay: "400ms" }}
             >
-              Stop paying humans to do robot work like data entry, repetitive emails, and clicking buttons. We build custom AI systems that run these operations automatically, so your team can focus on growth.
+              Custom AI systems that handle repetitive work, so your team can focus on what truly matters.
             </p>
           </div>
 
@@ -489,6 +488,19 @@ const Hero = () => {
                 <h2 className="mt-3 text-3xl font-semibold tracking-[-0.04em] text-white sm:text-4xl">
                   Three things, mostly.
                 </h2>
+                <ol className="mt-6 flex flex-wrap gap-2">
+                  {heroPanels.map((panel, index) => (
+                    <li key={panel.title}>
+                      <a
+                        href={`#build-${index + 1}`}
+                        className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3 py-1.5 text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-white/70 transition-colors hover:border-primary/40 hover:text-primary"
+                      >
+                        <span className="text-primary">{index + 1}</span>
+                        {panel.title}
+                      </a>
+                    </li>
+                  ))}
+                </ol>
               </div>
               <div className="mt-2 hidden self-start rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-[0.66rem] font-semibold uppercase tracking-[0.18em] text-primary lg:block">
                 workflow-first
@@ -515,12 +527,13 @@ const Hero = () => {
           <div className="divide-y divide-white/10 px-4 sm:px-0">
             {heroPanels.map((panel, index) => (
               <article
+                id={`build-${index + 1}`}
                 key={panel.title}
-                className="grid items-center gap-8 py-12 md:grid-cols-2 md:gap-14 md:py-16"
+                className="grid scroll-mt-28 items-center gap-8 py-12 md:grid-cols-2 md:gap-14 md:py-16"
               >
                 <div className={index % 2 === 1 ? "md:order-2" : undefined}>
                   <p className="text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-primary">
-                    {panel.exampleLabel}
+                    {String(index + 1).padStart(2, "0")}
                   </p>
                   <h3 className="mt-4 flex items-center gap-3 text-2xl font-semibold tracking-[-0.03em] text-white">
                     <panel.icon className="h-5 w-5 shrink-0 text-primary" />
@@ -530,13 +543,18 @@ const Hero = () => {
                   <p className="mt-5 text-sm leading-7 text-white/80 text-pretty">{panel.example}</p>
                 </div>
 
-                <div className="relative aspect-[16/10] overflow-hidden bg-black">
-                  <img
-                    src={panel.image}
-                    alt={panel.title}
-                    loading="lazy"
-                    className={`h-full w-full object-cover polish-vignette ${panel.imagePosition ?? "object-center"}`}
-                  />
+                <div>
+                  <p className="mb-3 text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-primary">
+                    {panel.exampleLabel}
+                  </p>
+                  <div className="relative aspect-[16/10] overflow-hidden bg-black">
+                    <img
+                      src={panel.image}
+                      alt={panel.example}
+                      loading="lazy"
+                      className={`h-full w-full object-cover polish-vignette ${panel.imagePosition ?? "object-center"}`}
+                    />
+                  </div>
                 </div>
               </article>
             ))}

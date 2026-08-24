@@ -14,7 +14,7 @@ export const pageSeo = {
     path: "/",
     title: "AI WALLAH | Automate Repetitive Work for Indian SMEs",
     description:
-      "Custom AI systems for Indian SMEs. Automate up to 80% of repetitive work — data entry, emails, handoffs. Workflow-first.",
+      "Custom AI systems that handle repetitive work, so your team can focus on what truly matters. Built for Indian SMEs.",
   },
   about: {
     path: "/about",
