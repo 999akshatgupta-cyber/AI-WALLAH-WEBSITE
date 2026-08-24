@@ -318,7 +318,7 @@ const Hero = () => {
       <section data-lp-section="hook" className="relative -mt-28 h-[100dvh] overflow-hidden bg-black sm:-mt-32">
         <div data-lp-part="still" className="absolute inset-0 z-0" aria-hidden="true">
           <img
-            src="/hero/hero-background-portrait.jpg?v=2"
+            src="/hero/hero-background-portrait.jpg?v=3"
             alt=""
             width={941}
             height={1672}
