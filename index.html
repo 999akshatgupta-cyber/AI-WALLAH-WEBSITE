@@ -116,6 +116,18 @@
       <p style="margin:1rem 0 0;font-size:clamp(1.2rem,3vw,2.5rem);font-weight:400;opacity:0.9;">welcome to AI WALLAH</p>
     </div>
   </div>
+  <script>
+    (function () {
+      // Failsafe only. Hero used to be the sole dismisser, so inner routes
+      // like /resume kept this overlay forever. SiteLayout now removes it
+      // after the real page paints — don't strip it earlier or the crawl
+      // shell in #root flashes on every non-home load.
+      setTimeout(function () {
+        var leftover = document.getElementById("boot-intro");
+        if (leftover) leftover.remove();
+      }, 8000);
+    })();
+  </script>
 
   <!-- Crawlable semantic shell (replaced by React on mount; visible to non-JS crawlers) -->
   <div id="root">

@@ -1,4 +1,4 @@
-import { ReactNode } from "react";
+import { ReactNode, useEffect } from "react";
 
 import Footer from "@/components/Footer";
 import Navigation from "@/components/Navigation";
@@ -10,6 +10,10 @@ interface SiteLayoutProps {
 }
 
 const SiteLayout = ({ children, className }: SiteLayoutProps) => {
+  useEffect(() => {
+    document.getElementById("boot-intro")?.remove();
+  }, []);
+
   return (
     <div className={cn("page-shell min-h-screen bg-background text-foreground overflow-x-clip", className)}>
       <Navigation />
