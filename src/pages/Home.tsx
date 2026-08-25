@@ -246,7 +246,7 @@ const Home = () => {
                     </div>
                     <Link
                       to="/contact"
-                      className="group/link mt-8 inline-flex w-fit items-center gap-3 rounded-full border border-primary/30 bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-all duration-300 hover:shadow-[0_0_28px_hsl(var(--primary)/0.28)]"
+                      className="group/link relative z-20 mt-8 inline-flex w-fit items-center gap-3 rounded-full border border-primary/30 bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-all duration-300 hover:shadow-[0_0_28px_hsl(var(--primary)/0.28)]"
                     >
                       <span>Start this project</span>
                       <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover/link:translate-x-1" />
@@ -269,7 +269,7 @@ const Home = () => {
 
       <div className="black-band" aria-hidden="true" />
 
-      <section data-lp-section="process" className="container py-16 sm:py-24 font-sans">
+      <section id="how-we-do-it" data-lp-section="process" className="container scroll-mt-28 py-16 sm:py-24 font-sans">
         <div className="mb-16 space-y-5 text-center">
           <span className="eyebrow">How we do it</span>
           <h2 className="display-title mx-auto max-w-4xl text-[clamp(2rem,4.6vw,3.75rem)] font-semibold leading-[1.12] tracking-tight text-foreground text-balance">
@@ -331,7 +331,7 @@ const Home = () => {
                     workflows can cut costs in your business.
                   </p>
                 </div>
-                <Button asChild variant="secondary">
+                <Button asChild variant="secondary" className="relative z-20 shrink-0">
                   <Link to="/contact">Get My Free Audit</Link>
                 </Button>
               </div>

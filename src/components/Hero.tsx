@@ -280,7 +280,7 @@ const Hero = () => {
       {/* Intro Overlay */}
       {introPhase !== "done" && (
         <section
-          className={`fixed inset-0 z-[70] flex items-center justify-center overflow-hidden bg-black transition-all duration-700 ${introPhase === "exit" ? "scale-[1.02] opacity-0" : "scale-100 opacity-100"
+          className={`fixed inset-0 z-[70] flex items-center justify-center overflow-hidden bg-black transition-all duration-700 ${introPhase === "exit" ? "pointer-events-none scale-[1.02] opacity-0" : "scale-100 opacity-100"
             }`}
         >
           {/* Background Video */}
@@ -313,7 +313,7 @@ const Hero = () => {
 
       {/* Top Hook Section: full-bleed still, type on a local veil */}
       <section data-lp-section="hook" className="relative -mt-28 h-[100dvh] overflow-hidden bg-black sm:-mt-32">
-        <div data-lp-part="still" className="absolute inset-0 z-0" aria-hidden="true">
+        <div data-lp-part="still" className="pointer-events-none absolute inset-0 z-0" aria-hidden="true">
           <img
             src="/hero/hero-background-portrait.jpg?v=3"
             alt=""
@@ -387,18 +387,26 @@ const Hero = () => {
 
           <div
             data-lp-part="actions"
-            className="relative mt-10 flex w-full max-w-xl flex-col items-center gap-3 sm:max-w-none sm:flex-row sm:justify-center sm:gap-4 animate-in fade-in slide-in-from-bottom-6 duration-700 ease-out"
+            className="relative z-30 mt-10 flex w-full max-w-xl flex-col items-center gap-3 sm:max-w-none sm:flex-row sm:justify-center sm:gap-4 animate-in fade-in slide-in-from-bottom-6 duration-700 ease-out"
             style={{ animationDelay: "550ms" }}
           >
             <Button asChild size="lg" className="group h-auto w-full py-3.5 sm:h-14 sm:w-auto sm:py-0">
               <Link to="/contact" className="flex items-center justify-center text-center whitespace-normal">
-                HOW IT WORKS / BOOK A FREE AUDIT
+                Book a free audit
                 <ArrowRight className="ml-2 h-4 w-4 shrink-0 transition-transform group-hover:translate-x-1" />
               </Link>
             </Button>
 
             <Button asChild size="lg" variant="outline" className="h-12 w-full border-white/35 bg-black/30 text-white hover:bg-white/10 hover:text-white sm:h-14 sm:w-auto">
-              <Link to="/about">HOW WE WORK</Link>
+              <a
+                href="#how-we-do-it"
+                onClick={(event) => {
+                  event.preventDefault();
+                  document.getElementById("how-we-do-it")?.scrollIntoView({ behavior: "smooth", block: "start" });
+                }}
+              >
+                How it works
+              </a>
             </Button>
           </div>
 

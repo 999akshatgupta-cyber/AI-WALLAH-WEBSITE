@@ -49,7 +49,7 @@ const SliderRow = ({
 
 const LocalPreviewPanel = () => {
   const [ready, setReady] = useState(false);
-  const [open, setOpen] = useState(true);
+  const [open, setOpen] = useState(false);
   const [copied, setCopied] = useState(false);
   const [state, setState] = useState<LocalPreviewState>(LOCAL_PREVIEW_DEFAULTS);
 
