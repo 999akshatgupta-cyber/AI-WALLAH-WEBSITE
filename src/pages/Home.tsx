@@ -11,23 +11,23 @@ import { pageSeo } from "@/lib/seo";
 
 const capabilities = [
   {
-    title: "Intelligent Automation",
+    title: "Let the work happen on its own.",
     description:
-      "We connect your existing software (CRM, Sheets, Email) so they talk to each other automatically. No more manual data entry.",
+      "Your team shouldn't repeat the same steps across different tools. We connect what you already use and run the process from start to finish.",
     tags: ["n8n", "System Integration", "Custom Workflows"],
     image: "/Intelligent Automation.jpeg",
   },
   {
-    title: "Data & Reporting",
+    title: "See what needs attention today.",
     description:
-      "We build systems that automatically pull up your daily/weekly metrics so you don't have to wait for an employee to build a report.",
+      "Instead of spending hours in spreadsheets, you get a simple view of what is happening in the business and what to act on.",
     tags: ["LLM Pipelines", "Data Synthesis", "Analytics"],
     image: "/Data & Reporting.jpeg",
   },
   {
-    title: "Customer Interaction",
+    title: "Let AI handle the questions you hear every day.",
     description:
-      "We build AI agents that handle your frontline customer questions 24/7, answering exactly how you want them to.",
+      "We train it on your documents, FAQs and past conversations. Customers get quick answers. Your team only takes the ones that need a person.",
     tags: ["Voice AI", "Chat Agents", "Support"],
     image: "/Customer Interaction.jpeg",
   },
@@ -82,26 +82,22 @@ const processSteps = [
   {
     label: "01 / Discovery",
     title: "The Deep Dive",
-    description:
-      "We start by mapping your business. We talk to your team, understand your daily operations, and find the exact points where time and money are bleeding.",
+    description: "We map how your team actually works — and where time is leaking.",
   },
   {
     label: "02 / Strategy",
     title: "The Blueprint",
-    description:
-      "We present a clear, no-nonsense proposal detailing exactly which AI workflows can be implemented, the timeline, and the projected ROI. If we can't save you money or make you faster, we won't pitch you.",
+    description: "A plain plan: what we build, how long, and what it saves.",
   },
   {
     label: "03 / Execution",
     title: "The Build",
-    description:
-      "We build and integrate the systems directly into your current infrastructure. No massive learning curves for your team.",
+    description: "We plug into the tools you already use. No new stack to learn.",
   },
   {
     label: "04 / Scaling",
-    title: "The Handoff & Optimization",
-    description:
-      "We ensure your team knows how to use the new systems, and we monitor the automated workflows to optimize them for maximum efficiency.",
+    title: "The Handoff",
+    description: "We train your team and keep the workflows running.",
   },
 ];
 
@@ -129,7 +125,7 @@ const Home = () => {
             Your team is too expensive to be doing <span className="accent-word">robot work.</span>
           </h2>
           <p className="max-w-2xl mx-auto text-sm leading-8 text-muted-foreground sm:text-base">
-            Right now, your team is spending hours moving data between tools, replying to the same kind of emails, and doing the same handoffs every day. Most of that is work an AI system can do in the background. Off-the-shelf software won't fix it because it's not built for how <em className="text-foreground not-italic font-medium">your</em> business runs. We build that system around the way you already work.
+            Your team spends hours moving data, replying to the same emails, and repeating the same tasks. AI can handle much of this in the background. We build systems around how your business already works.
           </p>
         </div>
 
@@ -177,6 +173,33 @@ const Home = () => {
       </section>
 
       <div className="black-band" aria-hidden="true" />
+
+      <section className="relative bg-black px-[2cm]" aria-label="Workspace">
+        <div className="relative">
+          <img
+            src="/hero/second-hero-portrait.jpg"
+            alt=""
+            width={682}
+            height={1024}
+            decoding="async"
+            className="lp-second-still h-auto w-full lg:hidden"
+          />
+          <img
+            src="/hero/second-hero.jpg?v=4"
+            alt=""
+            width={1536}
+            height={1024}
+            decoding="async"
+            className="lp-second-still hidden h-auto w-full lg:block"
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-x-0 bottom-0 h-24 sm:h-32"
+            style={{ background: "linear-gradient(to bottom, transparent, #052e3a)" }}
+          />
+        </div>
+        <div className="still-fade h-28 sm:h-36 lg:h-44" aria-hidden="true" />
+      </section>
 
       <div data-lp-section="stats">
         <StatsSection />
@@ -246,28 +269,27 @@ const Home = () => {
 
       <div className="black-band" aria-hidden="true" />
 
-      <section data-lp-section="process" className="container py-16 sm:py-24">
-        <div className="mb-10 max-w-3xl space-y-4">
-          <span className="eyebrow">The Integration Process</span>
-          <h2 className="display-title max-w-3xl text-[clamp(2rem,4.2vw,3.25rem)] font-semibold leading-[1.15] tracking-tight text-foreground text-balance">
-            We don&apos;t guess. We analyze, build, and deploy with{" "}
-            <span className="accent-word">precision.</span>
+      <section data-lp-section="process" className="container py-16 sm:py-24 font-sans">
+        <div className="mb-16 space-y-5 text-center">
+          <span className="eyebrow">How we do it</span>
+          <h2 className="display-title mx-auto max-w-4xl text-[clamp(2rem,4.6vw,3.75rem)] font-semibold leading-[1.12] tracking-tight text-foreground text-balance">
+            We start with your work. Then we <span className="accent-word">build.</span>
           </h2>
         </div>
 
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {processSteps.map((step) => (
             <article
               key={step.label}
-              className="panel-surface rounded-[2rem] p-8 transition-all duration-300 hover:bg-white/[0.06] hover:border-white/20 hover:-translate-y-1"
+              className="flex min-h-[16rem] flex-col rounded-[2rem] border border-white/8 bg-white/[0.03] p-7 sm:p-8"
             >
               <p className="text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-primary">
                 {step.label}
               </p>
-              <h3 className="mt-5 text-3xl font-semibold tracking-[-0.03em] text-foreground">
+              <h3 className="mt-6 text-xl font-semibold tracking-[-0.03em] text-foreground sm:text-2xl">
                 {step.title}
               </h3>
-              <p className="mt-4 text-sm leading-7 text-muted-foreground">
+              <p className="mt-4 text-sm leading-6 text-white/50">
                 {step.description}
               </p>
             </article>

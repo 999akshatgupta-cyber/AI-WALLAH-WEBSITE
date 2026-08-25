@@ -1,5 +1,5 @@
 import { useEffect, useState, useRef } from "react";
-import { ArrowRight, AudioWaveform, Bot, Workflow } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 
 import { Button } from "@/components/ui/button";
@@ -19,39 +19,36 @@ const shouldSkipIntro = () => {
   return /HeadlessChrome|Puppeteer|Prerender/i.test(navigator.userAgent);
 };
 
-const heroMetrics = [
-  { label: "Focus", value: "Operational friction & custom workflows" },
-  { label: "Outcome", value: "Lower costs, higher margins" },
-  { label: "Approach", value: "First principles, not hype" },
-];
-
 const heroPanels = [
   {
-    icon: Workflow,
-    title: "Intelligent Automation",
-    description: "We connect your existing tools and automate the manual handoffs that slow your team down.",
+    shortLabel: "Automation",
+    title: "Let the work happen on its own.",
+    description:
+      "Your team shouldn't repeat the same steps across different tools. We connect what you already use and run the process from start to finish.",
     exampleLabel: "Built for a CA firm",
     example:
-      "Client documents, recurring filings and internal reporting now move through the workflow on their own — no one re-enters the same data twice.",
+      "Documents, filings and reports move through the process on their own — nobody enters the same information twice.",
     image: "/builds/automation.png",
   },
   {
-    icon: AudioWaveform,
-    title: "Data & Insights",
-    description: "We turn raw, messy business data into decisions your team can act on the same day.",
+    shortLabel: "Reporting",
+    title: "See what needs attention today.",
+    description:
+      "Instead of spending hours in spreadsheets, you get a simple view of what is happening in the business and what to act on.",
     exampleLabel: "Built for a coaching institute",
     example:
-      "Every student's mock test is broken down by topic, concept and difficulty automatically — so teachers know exactly what to fix, not just the score.",
+      "Every student's test is broken down by topic and difficulty, so teachers can see where students need help.",
     image: "/builds/data-insights.png",
     imagePosition: "object-top",
   },
   {
-    icon: Bot,
-    title: "Customer Interaction",
-    description: "Voice and text agents that handle frontline questions instantly, 24/7, in your brand's tone.",
+    shortLabel: "Customer Support",
+    title: "Let AI handle the questions you hear every day.",
+    description:
+      "We train it on your documents, FAQs and past conversations. Customers get quick answers. Your team only takes the ones that need a person.",
     exampleLabel: "Built for a customer support team",
     example:
-      "An agent trained on the business's own documents, FAQs and past chats answers repeat queries — the team only steps in when it actually matters.",
+      "Common questions get answered straight away. Unusual or important conversations come to your team.",
     image: "/builds/customer-interaction.png",
   },
 ];
@@ -413,140 +410,52 @@ const Hero = () => {
 
       <div className="black-band" aria-hidden="true" />
 
-      {/* Main Hero that scrubs canvas on scroll */}
-      <div data-lp-section="canvas" ref={containerRef} className="relative h-[250vh] bg-black">
-        {/* Sticky Container */}
-        <div className="sticky top-0 flex h-[100svh] w-full items-end overflow-hidden bg-black">
-          <canvas
-            ref={canvasRef}
-            className="pointer-events-none absolute inset-0 z-[5] polish-y"
-          />
-
-          <div className="pointer-events-none absolute inset-x-0 top-0 z-[6] h-[32%] bg-gradient-to-b from-black via-black/80 to-transparent" />
-          <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[6] h-[38%] bg-gradient-to-t from-black via-black/85 to-transparent" />
-
-          {/* Compact Bottom Dock — frosted glass bar with key info */}
-          <div className="hero-dock relative z-[7] w-full pb-8 pt-6 px-4 sm:px-8">
-            <div className="container">
-              <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
-
-                {/* Left: Tagline */}
-                <div className="flex items-center justify-center lg:justify-start gap-2 sm:gap-3 shrink-0">
-                  <p className="text-[0.65rem] sm:text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-primary text-center">
-                    Built on First Principles
-                  </p>
-                  <span className="hidden lg:inline text-white/20">—</span>
-                  <h2 className="hidden lg:block text-lg font-semibold tracking-[-0.03em] text-white">
-                    Not Hype.
-                  </h2>
-                </div>
-
-                {/* Right: Metric Pills */}
-                <div className="flex w-full lg:w-auto overflow-x-auto hide-scrollbar snap-x snap-mandatory pb-1 pt-1 -mx-4 px-4 sm:mx-0 sm:px-0 sm:pb-0 gap-2 sm:gap-3">
-                  {heroMetrics.map((metric) => (
-                    <div
-                      key={metric.label}
-                      className="hero-dock-pill flex-none w-[85%] sm:w-auto snap-center flex items-center rounded-xl sm:rounded-full px-4 py-3 sm:px-4 sm:py-2 backdrop-blur-xl bg-white/[0.06] border border-white/10 hover:bg-white/[0.12] transition-colors cursor-default"
-                    >
-                      <span className="text-[0.55rem] sm:text-[0.6rem] font-bold uppercase tracking-[0.18em] text-primary shrink-0 mr-2 sm:mr-3">
-                        {metric.label}:
-                      </span>
-                      <span className="text-xs sm:text-sm text-white/90 font-medium truncate sm:whitespace-normal">{metric.value}</span>
-                    </div>
-                  ))}
-                </div>
-
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div className="black-band" aria-hidden="true" />
-
-      {/* Scene: three things + cinematic still as one unit */}
-      <section data-lp-section="three" className="relative bg-black lg:py-28">
-        <div className="relative min-h-[100dvh] overflow-hidden bg-black lg:min-h-0 lg:overflow-visible">
-          <img
-            src="/hero/second-hero-portrait.jpg"
-            alt=""
-            width={682}
-            height={1024}
-            decoding="async"
-            className="lp-second-still absolute inset-0 h-full w-full object-cover object-[center_42%] lg:hidden"
-          />
-          <div className="absolute inset-0 bg-black lg:hidden" style={{ opacity: "var(--lp-second-overlay)" }} />
-          <div className="pointer-events-none absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-black to-transparent lg:hidden" />
-          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-black to-transparent lg:hidden" />
-
-          <div className="container relative z-10 pt-16 lg:pt-0">
-            <div className="mb-10 flex items-start justify-between gap-4">
-              <div>
-                <p className="text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-primary">
-                  What we build
-                </p>
-                <h2 className="mt-3 text-3xl font-semibold tracking-[-0.04em] text-white sm:text-4xl">
-                  Three things, mostly.
-                </h2>
-                <ol className="mt-6 flex flex-wrap gap-2">
-                  {heroPanels.map((panel, index) => (
-                    <li key={panel.title}>
-                      <a
-                        href={`#build-${index + 1}`}
-                        className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3 py-1.5 text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-white/70 transition-colors hover:border-primary/40 hover:text-primary"
-                      >
-                        <span className="text-primary">{index + 1}</span>
-                        {panel.title}
-                      </a>
-                    </li>
-                  ))}
-                </ol>
-              </div>
-              <div className="mt-2 hidden self-start rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-[0.66rem] font-semibold uppercase tracking-[0.18em] text-primary lg:block">
-                workflow-first
-              </div>
-            </div>
+      <section data-lp-section="three" className="relative bg-black py-20 sm:py-28">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6">
+          <div>
+            <p className="text-[0.68rem] font-semibold uppercase tracking-[0.2em] text-primary">
+              What we build
+            </p>
+            <h2 className="display-title mt-5 max-w-4xl text-[clamp(2rem,4.6vw,3.75rem)] font-semibold leading-[1.12] tracking-tight text-white text-balance">
+              We make everyday business work <span className="text-primary">simpler.</span>
+            </h2>
+            <ol className="mt-5 flex flex-wrap gap-2">
+              {heroPanels.map((panel, index) => (
+                <li key={panel.shortLabel}>
+                  <a
+                    href={`#build-${index + 1}`}
+                    className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-3 py-1.5 text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-white/70 transition-colors hover:border-primary/40 hover:text-primary"
+                  >
+                    <span className="text-primary">{String(index + 1).padStart(2, "0")}</span>
+                    {panel.shortLabel}
+                  </a>
+                </li>
+              ))}
+            </ol>
           </div>
 
-          <div className="relative mx-auto hidden max-w-6xl px-6 lg:block">
-            <div className="relative overflow-hidden bg-black lg:aspect-[1536/1024]">
-              <img
-                src="/hero/second-hero.jpg?v=4"
-                alt=""
-                width={1536}
-                height={1024}
-                decoding="async"
-                className="lp-second-still h-full w-full object-cover object-center"
-              />
-              <div className="absolute inset-0 bg-black" style={{ opacity: "var(--lp-second-overlay)" }} />
-            </div>
-          </div>
-        </div>
-
-        <div className="relative mx-auto max-w-6xl px-0 sm:px-6">
-          <div className="divide-y divide-white/10 px-4 sm:px-0">
+          <div className="mt-10 divide-y divide-white/10 border-t border-white/10">
             {heroPanels.map((panel, index) => (
               <article
                 id={`build-${index + 1}`}
                 key={panel.title}
-                className="grid scroll-mt-28 items-center gap-8 py-12 md:grid-cols-2 md:gap-14 md:py-16"
+                className="grid scroll-mt-28 items-center gap-8 py-10 md:grid-cols-2 md:gap-14 md:py-14"
               >
                 <div className={index % 2 === 1 ? "md:order-2" : undefined}>
                   <p className="text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-primary">
-                    {String(index + 1).padStart(2, "0")}
+                    {String(index + 1).padStart(2, "0")} / {panel.shortLabel}
                   </p>
-                  <h3 className="mt-4 flex items-center gap-3 text-2xl font-semibold tracking-[-0.03em] text-white">
-                    <panel.icon className="h-5 w-5 shrink-0 text-primary" />
+                  <h3 className="mt-4 max-w-md text-2xl font-semibold tracking-[-0.03em] text-white sm:text-[1.7rem]">
                     {panel.title}
                   </h3>
-                  <p className="mt-4 text-sm leading-7 text-white/60 text-pretty">{panel.description}</p>
-                  <p className="mt-5 text-sm leading-7 text-white/80 text-pretty">{panel.example}</p>
+                  <p className="mt-4 max-w-md text-sm leading-7 text-white/60 text-pretty">{panel.description}</p>
                 </div>
 
                 <div>
-                  <p className="mb-3 text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-primary">
+                  <p className="text-[0.72rem] font-semibold uppercase tracking-[0.18em] text-primary">
                     {panel.exampleLabel}
                   </p>
+                  <p className="mt-2 mb-4 max-w-lg text-sm leading-6 text-white/55 text-pretty">{panel.example}</p>
                   <div className="relative aspect-[16/10] overflow-hidden bg-black">
                     <img
                       src={panel.image}
@@ -561,6 +470,22 @@ const Hero = () => {
           </div>
         </div>
       </section>
+
+      <div className="black-band" aria-hidden="true" />
+
+      {/* Main Hero that scrubs canvas on scroll */}
+      <div data-lp-section="canvas" ref={containerRef} className="relative h-[250vh] bg-black">
+        {/* Sticky Container */}
+        <div className="sticky top-0 h-[100svh] w-full overflow-hidden bg-black">
+          <canvas
+            ref={canvasRef}
+            className="pointer-events-none absolute inset-0 z-[5] polish-y"
+          />
+
+          <div className="pointer-events-none absolute inset-x-0 top-0 z-[6] h-[32%] bg-gradient-to-b from-black via-black/80 to-transparent" />
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[6] h-[38%] bg-gradient-to-t from-black via-black/85 to-transparent" />
+        </div>
+      </div>
     </>
   );
 };

@@ -228,15 +228,13 @@
     text-shadow: 0 0 24px hsl(var(--primary) / 0.16);
   }
 
-  .hero-dock {
-    background: linear-gradient(180deg, transparent 0%, hsl(0 0% 0% / 0.65) 40%);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border-top: 1px solid hsl(0 0% 100% / 0.06);
-  }
-
-  .hero-dock-pill {
-    box-shadow: 0 4px 20px hsl(0 0% 0% / 0.4), inset 0 1px 1px hsl(0 0% 100% / 0.15);
+  .still-fade {
+    background: linear-gradient(
+      to bottom,
+      #052e3a 0%,
+      #02161d 45%,
+      #000 100%
+    );
   }
 
   /* Utility for horizontal scrolling without visible scrollbar */
