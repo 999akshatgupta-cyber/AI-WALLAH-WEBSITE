@@ -38,4 +38,4 @@ Indian small and mid-sized businesses, coaching institutes, CA firms, and servic
 
 - Email: akshatg@aiwallah.in
 - Phone: +91 77375 72066
-- Based in: NITK Suratkal, Karnataka, India
+- Based in: NITK Surathkal, Karnataka, India

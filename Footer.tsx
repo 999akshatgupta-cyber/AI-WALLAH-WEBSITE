@@ -58,7 +58,7 @@ const Footer = ({ className }: FooterProps) => {
           </div>
 
           <div className="mt-10 flex flex-col gap-3 border-t border-white/8 pt-6 text-[0.68rem] font-semibold uppercase tracking-[0.24em] text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
-            <p>Based in NITK Suratkal, India</p>
+            <p>Based in NITK Surathkal, India</p>
             <p>{year} AI WALLAH / Akshat Gupta</p>
           </div>
         </div>

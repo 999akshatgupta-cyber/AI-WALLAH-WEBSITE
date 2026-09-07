@@ -97,7 +97,7 @@ const Contact = () => {
         metrics={[
           { label: "Email", value: CONTACT_EMAIL },
           { label: "Phone", value: "+91 77375 72066" },
-          { label: "Based in", value: "NITK Suratkal, Karnataka, India" },
+          { label: "Based in", value: "NITK Surathkal, Karnataka, India" },
         ]}
         aside={
           <div className="space-y-5">
@@ -246,7 +246,7 @@ const Contact = () => {
                 <li>
                   <span className="inline-flex items-center gap-3 text-muted-foreground">
                     <MapPin className="h-4 w-4 text-primary" />
-                    <span>Based in NITK Suratkal, Karnataka, India</span>
+                    <span>Based in NITK Surathkal, Karnataka, India</span>
                   </span>
                 </li>
               </ul>

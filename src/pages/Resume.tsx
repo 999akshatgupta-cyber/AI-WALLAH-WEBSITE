@@ -92,11 +92,11 @@ const Resume = () => {
             </span>
           </>
         }
-        description="19 years old. B.Tech at NITK Suratkal. AI Technologist. Founder of AI WALLAH. This page is a quick look at the work, the skills, and the track record."
+        description="19 years old. B.Tech at NITK Surathkal. AI Technologist. Founder of AI WALLAH. This page is a quick look at the work, the skills, and the track record."
         metrics={[
           { label: "Role", value: "Founder, AI Technologist" },
-          { label: "Based in", value: "NITK Suratkal, Karnataka, India" },
-          { label: "Studying", value: "B.Tech, NITK Suratkal" },
+          { label: "Based in", value: "NITK Surathkal, Karnataka, India" },
+          { label: "Studying", value: "B.Tech, NITK Surathkal" },
           { label: "Email", value: "akshatg@aiwallah.in" },
         ]}
         aside={
@@ -141,9 +141,9 @@ const Resume = () => {
             <span className="eyebrow">Education</span>
             <div className="mt-6 space-y-3">
               <h3 className="text-lg font-semibold tracking-tight text-foreground">
-                National Institute of Technology Karnataka (NITK), Suratkal
+                National Institute of Technology Karnataka (NITK), Surathkal
               </h3>
-              <p className="text-sm text-muted-foreground">B.Tech, NITK Suratkal</p>
+              <p className="text-sm text-muted-foreground">B.Tech, NITK Surathkal</p>
             </div>
 
             <div className="mt-10 border-t border-white/8 pt-6">
