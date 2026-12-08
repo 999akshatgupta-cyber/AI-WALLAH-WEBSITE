@@ -3,6 +3,7 @@ import { ArrowRight } from "lucide-react";
 
 import PageHero from "@/components/PageHero";
 import Seo from "@/components/Seo";
+import { pageSeo } from "@/lib/seo";
 import SiteLayout from "@/components/SiteLayout";
 
 const solutions = [
@@ -29,11 +30,7 @@ const solutions = [
 const Solutions = () => {
   return (
     <SiteLayout>
-      <Seo
-        path="/solutions"
-        title="Solutions | AI WALLAH for CA Firms, Coaching & Support"
-        description="Explore AI WALLAH solutions for CA firms, coaching institutes, and customer support teams — custom systems built around how your business already runs."
-      />
+      <Seo {...pageSeo.solutions} />
 
       <PageHero
         eyebrow="Solutions"

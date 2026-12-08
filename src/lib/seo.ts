@@ -1,5 +1,5 @@
 export const SITE_URL = "https://automation.aiwallah.in";
-export const SITE_NAME = "AI WALLAH";
+export const SITE_NAME = "AI WALLAH Automation";
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/brand%20logo2.png`;
 
 export type PageSeo = {
@@ -12,7 +12,7 @@ export type PageSeo = {
 export const pageSeo = {
   home: {
     path: "/",
-    title: "AI WALLAH | Automate Repetitive Work for Indian SMEs",
+    title: "AI WALLAH Automation | Automate Repetitive Work for Indian SMEs",
     description:
       "Custom AI systems that handle repetitive work, so your team can focus on what truly matters. Built for Indian SMEs.",
   },
@@ -39,6 +39,12 @@ export const pageSeo = {
     title: "Contact AI WALLAH | Book a Free Operational Audit",
     description:
       "Book a free operational audit with AI WALLAH. Tell us how your business runs today — we'll show where AI can cut cost or time, honestly, even if the answer is not yet.",
+  },
+  solutions: {
+    path: "/solutions",
+    title: "Solutions | AI WALLAH for CA Firms, Coaching & Support",
+    description:
+      "Explore AI WALLAH solutions for CA firms, coaching institutes, and customer support teams — custom systems built around how your business already runs.",
   },
   caFirms: {
     path: "/ai-for-ca-firms",
@@ -71,8 +77,9 @@ export const organizationSchema = {
     {
       "@type": "Organization",
       "@id": `${SITE_URL}/#organization`,
-      name: "AI WALLAH",
-      alternateName: ["AI Wallah", "AIWALLAH"],
+      name: SITE_NAME,
+      alternateName: ["AI WALLAH automation", "AI Wallah Automation"],
+      parentOrganization: { "@type": "Organization", name: "AI WALLAH", url: "https://aiwallah.in/" },
       url: `${SITE_URL}/`,
       logo: {
         "@type": "ImageObject",
@@ -109,7 +116,7 @@ export const organizationSchema = {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
       url: `${SITE_URL}/`,
-      name: "AI WALLAH",
+      name: SITE_NAME,
       description: "Custom AI systems for Indian SMEs that automate repetitive work.",
       publisher: {
         "@id": `${SITE_URL}/#organization`,
@@ -119,7 +126,7 @@ export const organizationSchema = {
     {
       "@type": "ProfessionalService",
       "@id": `${SITE_URL}/#service`,
-      name: "AI WALLAH",
+      name: SITE_NAME,
       url: `${SITE_URL}/`,
       image: `${SITE_URL}/logo_final.png`,
       description:
