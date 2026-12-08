@@ -52,6 +52,12 @@ const Footer = ({ className }: FooterProps) => {
                     {link.label}
                   </Link>
                 ))}
+                <a
+                  href="https://aiwallah.in/"
+                  className="text-sm font-medium text-foreground transition-colors hover:text-primary"
+                >
+                  AI WALLAH Media (LinkedIn content) ↗
+                </a>
               </div>
             </div>
 
