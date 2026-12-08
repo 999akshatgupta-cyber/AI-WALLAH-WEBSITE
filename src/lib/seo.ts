@@ -1,4 +1,4 @@
-export const SITE_URL = "https://aiwallah.in";
+export const SITE_URL = "https://automation.aiwallah.in";
 export const SITE_NAME = "AI WALLAH";
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/brand%20logo2.png`;
 

@@ -37,4 +37,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://aiwallah.in/sitemap.xml
+Sitemap: https://automation.aiwallah.in/sitemap.xml

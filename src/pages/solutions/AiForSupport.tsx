@@ -19,8 +19,8 @@ const AiForSupport = () => {
           "@type": "WebPage",
           name: seo.title,
           description: seo.description,
-          url: `https://aiwallah.in${seo.path}`,
-          isPartOf: { "@id": "https://aiwallah.in/#website" },
+          url: `https://automation.aiwallah.in${seo.path}`,
+          isPartOf: { "@id": "https://automation.aiwallah.in/#website" },
           about: {
             "@type": "Thing",
             name: "AI customer support agents",

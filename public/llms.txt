@@ -3,17 +3,17 @@
 > Custom AI systems for Indian SMEs. We map how a business already runs, then automate repetitive work — data entry, emails, filings, support — only where it saves real time or money.
 
 ## Main pages
-- [Home](https://aiwallah.in/): Automate up to 80% of repetitive work with AI
-- [About](https://aiwallah.in/about): Who we are and how we work with Indian SMEs
-- [Projects](https://aiwallah.in/projects): Real systems we have built
-- [Founder](https://aiwallah.in/resume): Akshat Gupta
-- [Contact](https://aiwallah.in/contact): Book a free operational audit
+- [Home](https://automation.aiwallah.in/): Automate up to 80% of repetitive work with AI
+- [About](https://automation.aiwallah.in/about): Who we are and how we work with Indian SMEs
+- [Projects](https://automation.aiwallah.in/projects): Real systems we have built
+- [Founder](https://automation.aiwallah.in/resume): Akshat Gupta
+- [Contact](https://automation.aiwallah.in/contact): Book a free operational audit
 
 ## Solutions
-- [Solutions hub](https://aiwallah.in/solutions): Industry starting points
-- [AI for CA firms](https://aiwallah.in/ai-for-ca-firms): Document and filing workflow automation
-- [AI for coaching institutes](https://aiwallah.in/ai-for-coaching-institutes): Mock test performance analytics
-- [AI for customer support](https://aiwallah.in/ai-for-customer-support): RAG agents trained on your documents
+- [Solutions hub](https://automation.aiwallah.in/solutions): Industry starting points
+- [AI for CA firms](https://automation.aiwallah.in/ai-for-ca-firms): Document and filing workflow automation
+- [AI for coaching institutes](https://automation.aiwallah.in/ai-for-coaching-institutes): Mock test performance analytics
+- [AI for customer support](https://automation.aiwallah.in/ai-for-customer-support): RAG agents trained on your documents
 
 ## Key facts
 - Focus: Indian SMEs and mid-market operators

@@ -21,18 +21,18 @@ Indian small and mid-sized businesses, coaching institutes, CA firms, and servic
 
 ## Solutions
 
-- [AI for CA firms](https://aiwallah.in/ai-for-ca-firms) — client documents, recurring filings, internal reporting
-- [AI for coaching institutes](https://aiwallah.in/ai-for-coaching-institutes) — mock-test analytics by topic and concept
-- [AI for customer support](https://aiwallah.in/ai-for-customer-support) — RAG agents for repeat queries
+- [AI for CA firms](https://automation.aiwallah.in/ai-for-ca-firms) — client documents, recurring filings, internal reporting
+- [AI for coaching institutes](https://automation.aiwallah.in/ai-for-coaching-institutes) — mock-test analytics by topic and concept
+- [AI for customer support](https://automation.aiwallah.in/ai-for-customer-support) — RAG agents for repeat queries
 
 ## Key pages
 
-- [Home](https://aiwallah.in/)
-- [About](https://aiwallah.in/about)
-- [Projects](https://aiwallah.in/projects)
-- [Founder — Akshat Gupta](https://aiwallah.in/resume)
-- [Contact / free audit](https://aiwallah.in/contact)
-- [Solutions hub](https://aiwallah.in/solutions)
+- [Home](https://automation.aiwallah.in/)
+- [About](https://automation.aiwallah.in/about)
+- [Projects](https://automation.aiwallah.in/projects)
+- [Founder — Akshat Gupta](https://automation.aiwallah.in/resume)
+- [Contact / free audit](https://automation.aiwallah.in/contact)
+- [Solutions hub](https://automation.aiwallah.in/solutions)
 
 ## Contact
 
